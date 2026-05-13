@@ -1,6 +1,7 @@
 import { NgOptimizedImage } from '@angular/common';
 import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { TranslateDirective } from '@wawjs/ngx-translate';
+import { companyProfile } from '../../feature/company/company.data';
 
 @Component({
 	imports: [NgOptimizedImage, TranslateDirective],
@@ -9,4 +10,5 @@ import { TranslateDirective } from '@wawjs/ngx-translate';
 	changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class SocialsComponent {
+	protected readonly company = companyProfile;
 }
