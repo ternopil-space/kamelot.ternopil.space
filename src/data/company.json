@@ -1,0 +1,118 @@
+{
+	"_id": "kamelot",
+	"name": "Kamelot",
+	"lang": "uk",
+	"locale": "uk_UA",
+	"siteUrl": "https://kamelot.ternopil.space",
+	"logo": "/logo.webp",
+	"phone": "+38 067 354 56 86",
+	"email": "office@hotel-kamelot.te.ua",
+	"address": "м. Тернопіль, вул. Об'їзна, 6к",
+	"defaultSeo": {
+		"title": "Kamelot — готельно-ресторанний комплекс у Тернополі",
+		"description": "Готельно-ресторанний комплекс Kamelot у Тернополі: готель, ресторан, SPA-зона та конференц-зали. Зручне розташування, безкоштовне охоронне паркування, цілодобовий ресепшн.",
+		"keywords": [
+			"Kamelot",
+			"готель Тернопіль",
+			"ресторан Тернопіль",
+			"SPA Тернопіль",
+			"конференц-зал Тернопіль",
+			"банкет Тернопіль",
+			"вул. Об'їзна"
+		],
+		"author": "Kamelot",
+		"robots": "index, follow",
+		"image": "/gallery/demo-1.webp",
+		"type": "website",
+		"twitterCard": "summary_large_image"
+	},
+	"pageSeo": {
+		"/": {
+			"title": "Kamelot Тернопіль — готельно-ресторанний комплекс, SPA та конференц-зали",
+			"description": "Комфортне проживання, ресторан з українською та європейською кухнею, SPA та конференц-зали у Тернополі. Забронюйте номер або стіл.",
+			"image": "/gallery/demo-1.webp"
+		},
+		"/about": {
+			"title": "Про готель Kamelot у Тернополі — готельно-ресторанний комплекс",
+			"description": "Готельно-ресторанний комплекс Kamelot у Тернополі: 6 категорій номерів, ресторан, SPA-зона, конференц-зали, охоронне паркування та цілодобовий ресепшн.",
+			"image": "/gallery/demo-2.webp"
+		},
+		"/rooms": {
+			"title": "Номери готелю Kamelot Тернопіль — вул. Об'їзна, 6к",
+			"description": "6 категорій номерів: Економ мансарда, Стандарт Твін, Стандарт Дабл, Стандарт з ванною, Півлюкс, Стандарт сімейний. Цілодобовий ресепшн, паркування.",
+			"image": "/room/room-1.webp"
+		},
+		"/menu": {
+			"title": "Ресторан Kamelot у Тернополі — банкети, бізнес-ланчі, весілля",
+			"description": "Ресторан Kamelot у Тернополі: українська та європейська кухня, сніданки, бізнес-ланчі, банкети, весілля, корпоративи. Рум-сервіс для гостей готелю.",
+			"image": "/item/homemade-syrnyky-with-sour-cream.webp"
+		},
+		"/spa": {
+			"title": "SPA та сауни Kamelot Тернопіль — цілодобово",
+			"description": "SPA-зона Kamelot: сауна з басейном, велика сауна, контрастний басейн та масаж шиї. Працює цілодобово. Безкоштовне паркування.",
+			"image": "/gallery/demo-3.webp"
+		},
+		"/events": {
+			"title": "Конференц-зали Kamelot Тернопіль — події, тренінги, банкети",
+			"description": "Конференц-зал (90 гостей), переговорна кімната (20 гостей), літні альтанки (35 гостей). Проектор, мікрофони, Wi-Fi, паркування.",
+			"image": "/gallery/demo-2.webp"
+		},
+		"/gallery": {
+			"title": "Галерея Kamelot Тернопіль — готель, ресторан, SPA",
+			"description": "Фотогалерея готельно-ресторанного комплексу Kamelot у Тернополі: номери, ресторан, SPA, конференц-зали, тераса.",
+			"image": "/gallery/demo-1.webp"
+		},
+		"/socials": {
+			"title": "Контакти Kamelot Тернопіль — адреса, телефони, маршрут",
+			"description": "Контакти Kamelot: м. Тернопіль, вул. Об'їзна, 6к. Телефони готелю та ресторану, email, Facebook та Instagram.",
+			"image": "/gallery/demo-1.webp"
+		},
+		"/navigation": {
+			"robots": "noindex, follow"
+		},
+		"/favorites": {
+			"robots": "noindex, follow"
+		},
+		"/discounts": {
+			"robots": "noindex, follow"
+		},
+		"/loyalty": {
+			"robots": "noindex, follow"
+		},
+		"/articles": {
+			"robots": "noindex, follow"
+		},
+		"/quests": {
+			"robots": "noindex, follow"
+		},
+		"/questions": {
+			"robots": "noindex, follow"
+		},
+		"/rules": {
+			"robots": "noindex, follow"
+		},
+		"/reviews": {
+			"robots": "noindex, follow"
+		},
+		"/products": {
+			"robots": "noindex, follow"
+		},
+		"/jobs": {
+			"robots": "noindex, follow"
+		},
+		"/team": {
+			"robots": "noindex, follow"
+		}
+	},
+	"structuredData": {
+		"type": "LodgingBusiness",
+		"priceRange": "$$",
+		"servesCuisine": "Українська, Європейська",
+		"addressLocality": "Тернопіль",
+		"addressCountry": "UA",
+		"sameAs": [
+			"https://www.facebook.com/kamelot.ternopil",
+			"https://www.instagram.com/kamelot_ternopil"
+		]
+	}
+}

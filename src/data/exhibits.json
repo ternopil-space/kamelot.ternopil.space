@@ -1,0 +1,27 @@
+[
+	{
+		"slug": "kamelot-hotel-rooms",
+		"src": "gallery/demo-1.webp",
+		"alt": "Номери готелю Kamelot Тернопіль"
+	},
+	{
+		"slug": "kamelot-restaurant-interior",
+		"src": "gallery/demo-2.webp",
+		"alt": "Ресторан Kamelot Тернопіль"
+	},
+	{
+		"slug": "kamelot-spa-zone",
+		"src": "gallery/demo-3.webp",
+		"alt": "SPA-зона Kamelot Тернопіль"
+	},
+	{
+		"slug": "kamelot-conference-hall",
+		"src": "gallery/demo-1.webp",
+		"alt": "Конференц-зал Kamelot Тернопіль"
+	},
+	{
+		"slug": "kamelot-summer-terrace",
+		"src": "gallery/demo-2.webp",
+		"alt": "Літня тераса Kamelot Тернопіль"
+	}
+]

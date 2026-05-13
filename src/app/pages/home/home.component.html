@@ -1,0 +1,121 @@
+<main class="mx-auto max-w-[var(--container)] px-3 pb-8 pt-3 sm:px-4 sm:pb-10">
+	<section
+		class="overflow-hidden rounded-[1.5rem] border border-[var(--c-border)] bg-[var(--c-bg-secondary)] shadow-[var(--shadow-sm)]"
+	>
+		<div class="grid gap-6 p-4 sm:p-6 lg:grid-cols-[minmax(0,1fr)_minmax(18rem,0.82fr)] lg:items-center lg:p-8">
+			<div class="space-y-5">
+				<p class="text-[12px] font-semibold uppercase tracking-[0.18em] text-[var(--c-secondary)]">
+					{{ company.address }}
+				</p>
+				<h1 class="max-w-[16ch] text-4xl font-semibold leading-tight text-[var(--c-text-secondary)] sm:text-5xl">
+					{{ company.name }} — готельно-ресторанний комплекс у Тернополі
+				</h1>
+				<p class="max-w-2xl text-sm leading-7 text-[var(--c-text-primary)] sm:text-[15px]">
+					Готель з 6 категоріями номерів, ресторан із українською та європейською кухнею, SPA-зона з саунами та басейнами, конференц-зали для зустрічей та банкетів. Цілодобовий ресепшн, безкоштовне паркування, 2 км від центру міста.
+				</p>
+				<div class="flex flex-wrap gap-3">
+					<a class="ui-btn ui-btn-primary" [href]="'tel:' + company.phone.replace(/\\s/g, '')">
+						<span class="material-symbols-outlined text-[18px]">phone</span>
+						<span [translate]="'Зателефонувати'">{{ 'Зателефонувати' }}</span>
+					</a>
+					<a class="ui-btn ui-btn-secondary" routerLink="/rooms">
+						<span [translate]="'Номери готелю'">{{ 'Номери готелю' }}</span>
+					</a>
+					<a class="ui-btn ui-btn-secondary" routerLink="/menu">
+						<span [translate]="'Меню ресторану'">{{ 'Меню ресторану' }}</span>
+					</a>
+				</div>
+			</div>
+
+			<div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
+				<img
+					class="h-52 w-full rounded-[1.2rem] border border-[var(--c-border)] object-cover sm:h-60 lg:h-56"
+					ngSrc="/gallery/demo-1.webp"
+					translate
+					[translate]="{ alt: 'Kamelot готельно-ресторанний комплекс Тернопіль' }"
+					width="900"
+					height="600"
+					priority
+				/>
+				<div class="rounded-[1.2rem] border border-[var(--c-border)] bg-[var(--c-bg-primary)] p-4">
+					<p class="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--c-text-muted)]">
+						<span [translate]="'Контакти'">{{ 'Контакти' }}</span>
+					</p>
+					<div class="mt-3 space-y-3 text-sm leading-6 text-[var(--c-text-primary)]">
+						<p>
+							<span class="font-semibold text-[var(--c-text-secondary)]" [translate]="'Телефон'">{{ 'Телефон' }}</span>
+							<span class="ml-2">{{ company.phone }}</span>
+						</p>
+						<p>
+							<span class="font-semibold text-[var(--c-text-secondary)]" [translate]="'Email'">{{ 'Email' }}</span>
+							<span class="ml-2 break-all">{{ company.email }}</span>
+						</p>
+						<p>
+							<span class="font-semibold text-[var(--c-text-secondary)]" [translate]="'Адреса'">{{ 'Адреса' }}</span>
+							<span class="ml-2">{{ company.address }}</span>
+						</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="mt-4 rounded-[1.2rem] border border-[var(--c-border)] bg-[var(--c-bg-secondary)] p-4 sm:p-6">
+		<div class="flex flex-col gap-3 border-b border-[var(--c-border)] pb-5 sm:flex-row sm:items-end sm:justify-between">
+			<div>
+				<p class="text-[12px] font-semibold uppercase tracking-[0.18em] text-[var(--c-secondary)]">
+					<span [translate]="'Послуги'">{{ 'Послуги' }}</span>
+				</p>
+				<h2 class="mt-3 text-2xl font-semibold leading-tight text-[var(--c-text-secondary)]">
+					<span [translate]="'Все, що вам потрібно в одному комплексі'">
+						{{ 'Все, що вам потрібно в одному комплексі' }}
+					</span>
+				</h2>
+			</div>
+		</div>
+
+		<div class="mt-5 grid gap-4 md:grid-cols-2">
+			@for (service of services; track service.route) {
+				<article class="flex flex-col rounded-[1.2rem] border border-[var(--c-border)] bg-[var(--c-bg-primary)] p-4 sm:p-5">
+					<div class="flex items-start gap-4">
+						<div class="flex h-12 w-12 items-center justify-center rounded-lg bg-[var(--c-secondary)]/10">
+							<span class="material-symbols-outlined text-[28px] text-[var(--c-secondary)]">{{ service.icon }}</span>
+						</div>
+						<div class="flex-1">
+							<h3 class="text-lg font-semibold leading-tight text-[var(--c-text-secondary)]">
+								<span [translate]="service.title">{{ service.title }}</span>
+							</h3>
+							<p class="mt-2 text-sm leading-6 text-[var(--c-text-primary)]">
+								<span [translate]="service.summary">{{ service.summary }}</span>
+							</p>
+						</div>
+					</div>
+					<a class="mt-4 inline-block text-sm font-semibold text-[var(--c-secondary)] transition-opacity hover:opacity-80" [routerLink]="service.route">
+						<span [translate]="service.label">{{ service.label }}</span>
+					</a>
+				</article>
+			}
+		</div>
+	</section>
+
+	<section class="mt-4 rounded-[1.2rem] border border-[var(--c-border)] bg-[var(--c-bg-secondary)] p-4 sm:p-6">
+		<div class="mb-5 border-b border-[var(--c-border)] pb-5">
+			<p class="text-[12px] font-semibold uppercase tracking-[0.18em] text-[var(--c-secondary)]">
+				<span [translate]="'Переваги'">{{ 'Переваги' }}</span>
+			</p>
+			<h2 class="mt-3 text-2xl font-semibold leading-tight text-[var(--c-text-secondary)]">
+				<span [translate]="'Чому обирають Kamelot'">{{ 'Чому обирають Kamelot' }}</span>
+			</h2>
+		</div>
+
+		<div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+			@for (benefit of benefits; track benefit) {
+				<div class="rounded-[1rem] bg-[var(--c-bg-primary)] px-4 py-3">
+					<p class="text-sm font-semibold text-[var(--c-text-primary)]">
+						<span [translate]="benefit">{{ benefit }}</span>
+					</p>
+				</div>
+			}
+		</div>
+	</section>
+</main>

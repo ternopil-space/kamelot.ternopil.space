@@ -1,0 +1,62 @@
+[
+	{
+		"name": "Їжа",
+		"description": "Страви ресторану Kamelot",
+		"parent": "",
+		"slug": "food"
+	},
+	{
+		"name": "Напої",
+		"description": "Напої",
+		"parent": "",
+		"slug": "drinks"
+	},
+	{
+		"name": "Сніданки",
+		"description": "Сніданки та легкі закуски",
+		"parent": "food",
+		"slug": "breakfasts"
+	},
+	{
+		"name": "Перші страви",
+		"description": "Супи та перші страви",
+		"parent": "food",
+		"slug": "soups"
+	},
+	{
+		"name": "Салати",
+		"description": "Салати та закуски",
+		"parent": "food",
+		"slug": "salads"
+	},
+	{
+		"name": "Риба",
+		"description": "Рибні страви",
+		"parent": "food",
+		"slug": "fish"
+	},
+	{
+		"name": "Гарячі страви",
+		"description": "Основні страви",
+		"parent": "food",
+		"slug": "mains"
+	},
+	{
+		"name": "Гриль",
+		"description": "Страви на грилі",
+		"parent": "food",
+		"slug": "grill"
+	},
+	{
+		"name": "Десерти",
+		"description": "Десерти та солодкі страви",
+		"parent": "food",
+		"slug": "desserts"
+	},
+	{
+		"name": "Кава",
+		"description": "Гарячі та холодні напої",
+		"parent": "drinks",
+		"slug": "coffee"
+	}
+]
