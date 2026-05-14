@@ -1,27 +1,17 @@
 [
 	{
-		"slug": "kamelot-hotel-rooms",
+		"slug": "horeca-bar-service-photo",
 		"src": "gallery/demo-1.webp",
-		"alt": "Номери готелю Kamelot Тернопіль"
+		"alt": "Horeca bar service photo"
 	},
 	{
-		"slug": "kamelot-restaurant-interior",
+		"slug": "horeca-hotel-reception-photo-1",
 		"src": "gallery/demo-2.webp",
-		"alt": "Ресторан Kamelot Тернопіль"
+		"alt": "Horeca hotel reception photo"
 	},
 	{
-		"slug": "kamelot-spa-zone",
+		"slug": "horeca-hotel-reception-photo-2",
 		"src": "gallery/demo-3.webp",
-		"alt": "SPA-зона Kamelot Тернопіль"
-	},
-	{
-		"slug": "kamelot-conference-hall",
-		"src": "gallery/demo-1.webp",
-		"alt": "Конференц-зал Kamelot Тернопіль"
-	},
-	{
-		"slug": "kamelot-summer-terrace",
-		"src": "gallery/demo-2.webp",
-		"alt": "Літня тераса Kamelot Тернопіль"
+		"alt": "Horeca hotel reception photo"
 	}
 ]

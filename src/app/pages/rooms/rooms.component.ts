@@ -20,14 +20,16 @@ export class RoomsComponent {
 	private readonly _roomService = inject(RoomService);
 
 	protected readonly amenities = [
-		'Комфортні номери',
-		'Сніданки',
-		'Ресторан на території',
-		'Рум-сервіс',
-		'Wi-Fi у номерах',
-		'Охоронне паркування',
-		'Цілодобовий ресепшн',
-		'Лаундж-бар',
+		'Comfortable rooms',
+		'Breakfast for guests',
+		'Restaurant or cafe on site',
+		'Room service',
+		'Wi-Fi in rooms',
+		'Parking',
+		'Work area',
+		'Air conditioning',
+		'Transfer on request',
+		'Booking support',
 	];
 	protected readonly loadingCards = [1, 2, 3];
 	protected readonly rooms = this._roomService.rooms;
@@ -36,19 +38,19 @@ export class RoomsComponent {
 
 	protected readonly contactLinks: ContactLink[] = [
 		{
-			label: 'Зателефонувати (готель)',
-			href: 'tel:+380673545686',
-			description: '+38 067 354 56 86',
+			label: 'Call us',
+			href: 'tel:+380970000000',
+			description: '+38 097 000 00 00',
 		},
 		{
-			label: 'Зателефонувати (готель)',
-			href: 'tel:+380352514747',
-			description: '+38 0352 51 47 47',
+			label: 'Chat on Viber',
+			href: 'https://example.com/horeca-demo/viber',
+			description: 'Demo chat for quick booking',
 		},
 		{
-			label: 'Email (готель)',
-			href: 'mailto:office@hotel-kamelot.te.ua',
-			description: 'office@hotel-kamelot.te.ua',
+			label: 'Chat on Telegram',
+			href: 'https://example.com/horeca-demo/telegram',
+			description: '@horeca_demo',
 		},
 	];
 

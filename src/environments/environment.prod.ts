@@ -19,7 +19,7 @@ export const environment: {
 	companyId: 'demo',
 	appVersion: '1.0.0',
 	production: true,
-	defaultLanguage: 'ua',
+	defaultLanguage: 'en',
 	languages: [
 		{
 			code: 'en',

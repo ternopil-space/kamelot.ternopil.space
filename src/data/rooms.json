@@ -1,149 +1,104 @@
 [
 	{
-		"slug": "ekonom-mansarda",
-		"name": "Економ мансарда",
-		"description": "Затишний номер мансардного типу з усім необхідним для комфортного перебування. Підходить для самостійних мандрівників і ділових гостей.",
-		"price": "",
+		"slug": "economy-mansard",
+		"name": "Economy Mansard",
+		"description": "A cozy, practical room under the roof with sloping ceilings, ideal for budget-conscious guests.",
+		"price": "від UAH 900/night",
 		"image": "/room/room-1.webp",
-		"imageAlt": "Номер Економ мансарда у готелі Kamelot Тернопіль",
-		"size": "",
-		"occupancy": "",
-		"bed": "",
-		"bathroom": "",
+		"imageAlt": "Economy mansard room with cozy design",
+		"size": "18 m2",
+		"occupancy": "Up to 1–2 guests",
+		"bed": "1 single or 1 double bed",
+		"bathroom": "Private bathroom",
 		"body": [
-			"Номер мансардного типу в готелі Kamelot пропонує комфортний відпочинок у затишній атмосфері. Підходить для ділових поїздок та самостійного відпочинку.",
-			"У номері є все необхідне для зручного перебування. Ціни та наявність уточнюйте при бронюванні."
+			"This room is designed for guests who want a comfortable, affordable stay near the city center.",
+			"Essential amenities and a welcoming atmosphere make it a practical choice for short stays or business visits."
 		],
-		"amenities": [
-			"Біла постільна білизна",
-			"Рушники",
-			"Косметика та фен",
-			"Wi-Fi",
-			"Охоронне паркування"
-		]
+		"amenities": ["Wi-Fi", "Air conditioning", "Bathroom", "Towels", "Hygiene products"]
 	},
 	{
-		"slug": "standart-tvin",
-		"name": "Стандарт Твін",
-		"description": "Стандартний номер з двома окремими ліжками. Зручний варіант для подорожей вдвох або ділових партнерів.",
-		"price": "",
+		"slug": "standard-twin",
+		"name": "Standard Twin",
+		"description": "A spacious room with two single beds, perfect for two guests who prefer separate sleeping areas.",
+		"price": "від UAH 1200/night",
 		"image": "/room/room-2.webp",
-		"imageAlt": "Номер Стандарт Твін у готелі Kamelot Тернопіль",
-		"size": "",
-		"occupancy": "2 особи",
-		"bed": "2 односпальних ліжка",
-		"bathroom": "Приватна ванна кімната",
+		"imageAlt": "Standard twin room with two beds",
+		"size": "24 m2",
+		"occupancy": "Up to 2 guests",
+		"bed": "2 single beds",
+		"bathroom": "Private bathroom",
 		"body": [
-			"Номер Стандарт Твін обладнано двома окремими ліжками, що робить його зручним для двох гостей, які подорожують разом.",
-			"Номер включає всі базові зручності. Ціни та наявність уточнюйте при бронюванні."
+			"This room offers comfort and practicality for couples, colleagues, or friends who prefer individual sleeping spaces.",
+			"Plenty of space and modern amenities create a relaxed, welcoming environment."
 		],
-		"amenities": [
-			"Два односпальних ліжка",
-			"Біла постільна білизна",
-			"Рушники",
-			"Косметика та фен",
-			"Wi-Fi",
-			"Охоронне паркування"
-		]
+		"amenities": ["Wi-Fi", "Air conditioning", "Bathroom", "Work desk", "Towels", "Hygiene products"]
 	},
 	{
-		"slug": "standart-dabl",
-		"name": "Стандарт Дабл",
-		"description": "Стандартний номер з двоспальним ліжком. Ідеальний вибір для пар або гостей, які надають перевагу просторішому відпочинку.",
-		"price": "",
+		"slug": "standard-double",
+		"name": "Standard Double",
+		"description": "A comfortable room with a double bed, ideal for couples looking for a cozy, intimate stay.",
+		"price": "від UAH 1200/night",
 		"image": "/room/room-3.webp",
-		"imageAlt": "Номер Стандарт Дабл у готелі Kamelot Тернопіль",
-		"size": "",
-		"occupancy": "2 особи",
-		"bed": "Двоспальне ліжко",
-		"bathroom": "Приватний душ",
+		"imageAlt": "Standard double room with double bed",
+		"size": "24 m2",
+		"occupancy": "Up to 2 guests",
+		"bed": "1 queen bed",
+		"bathroom": "Private bathroom",
 		"body": [
-			"Номер Стандарт Дабл — комфортний вибір для пар і гостей, яким потрібне затишне двоспальне ліжко.",
-			"Ціни та наявність номерів уточнюйте при бронюванні."
+			"This room is designed as a calm, comfortable retreat for couples and travelers who value privacy and relaxation.",
+			"Modern furnishings and thoughtful amenities make every night memorable."
 		],
-		"amenities": [
-			"Двоспальне ліжко",
-			"Біла постільна білизна",
-			"Рушники",
-			"Косметика та фен",
-			"Wi-Fi",
-			"Охоронне паркування"
-		]
+		"amenities": ["Wi-Fi", "Air conditioning", "Bathroom", "Hairdryer", "Towels", "Hygiene products"]
 	},
 	{
-		"slug": "standart-z-vannoyu",
-		"name": "Стандарт з ванною",
-		"description": "Стандартний номер із повноцінною ванною кімнатою. Більше комфорту для тих, хто цінує простір і зручність.",
-		"price": "",
-		"image": "/room/room-1.webp",
-		"imageAlt": "Номер Стандарт з ванною у готелі Kamelot Тернопіль",
-		"size": "",
-		"occupancy": "2 особи",
-		"bed": "Двоспальне ліжко",
-		"bathroom": "Ванна кімната",
+		"slug": "standard-with-bathroom",
+		"name": "Standard with Bathroom",
+		"description": "A room with an en-suite bathroom, offering privacy and comfort for guests who appreciate convenience.",
+		"price": "від UAH 1100/night",
+		"image": "/room/room-4.webp",
+		"imageAlt": "Standard room with private bathroom",
+		"size": "22 m2",
+		"occupancy": "Up to 2 guests",
+		"bed": "1 double bed or 2 single beds",
+		"bathroom": "Private bathroom with shower",
 		"body": [
-			"Номер Стандарт з ванною пропонує більше простору та повноцінну ванну кімнату для розслаблення після подорожі або насиченого дня.",
-			"Ціни та наявність уточнюйте при бронюванні."
+			"This room combines comfort with practical amenities, making it perfect for guests who value privacy.",
+			"Well-appointed space suitable for short and extended stays."
 		],
-		"amenities": [
-			"Двоспальне ліжко",
-			"Ванна кімната",
-			"Біла постільна білизна",
-			"Рушники",
-			"Косметика та фен",
-			"Wi-Fi",
-			"Охоронне паркування"
-		]
+		"amenities": ["Wi-Fi", "Air conditioning", "Private bathroom", "Work desk", "Towels", "Hygiene products"]
 	},
 	{
-		"slug": "pivlyuks",
-		"name": "Півлюкс",
-		"description": "Просторіший номер підвищеного комфорту з покращеним оздобленням. Для тих, хто цінує затишок і більше зручностей.",
-		"price": "",
-		"image": "/room/room-2.webp",
-		"imageAlt": "Номер Півлюкс у готелі Kamelot Тернопіль",
-		"size": "",
-		"occupancy": "2 особи",
-		"bed": "Двоспальне ліжко",
-		"bathroom": "Ванна кімната",
+		"slug": "half-suite",
+		"name": "Half Suite",
+		"description": "A semi-suite room with a separate seating area and luxury amenities, for guests seeking extra comfort.",
+		"price": "від UAH 1600/night",
+		"image": "/room/room-5.webp",
+		"imageAlt": "Half-suite room with seating area",
+		"size": "32 m2",
+		"occupancy": "Up to 2 guests",
+		"bed": "1 queen bed + seating area",
+		"bathroom": "Spacious private bathroom",
 		"body": [
-			"Номер Півлюкс пропонує більший простір і підвищений рівень комфорту порівняно зі стандартними категоріями.",
-			"Ціни та наявність уточнюйте при бронюванні."
+			"This room is designed for guests who want more space and a touch of luxury during their stay.",
+			"The separate seating area is ideal for relaxation or informal meetings while maintaining comfort and privacy."
 		],
-		"amenities": [
-			"Двоспальне ліжко",
-			"Просторіша ванна кімната",
-			"Біла постільна білизна",
-			"Рушники",
-			"Косметика та фен",
-			"Wi-Fi",
-			"Охоронне паркування",
-			"Цілодобовий ресепшн"
-		]
+		"amenities": ["Wi-Fi", "Air conditioning", "Spacious bathroom", "Seating area", "Work desk", "Premium towels", "Hygiene products"]
 	},
 	{
-		"slug": "standart-simeinyi",
-		"name": "Стандарт сімейний",
-		"description": "Просторий сімейний номер з місцем для дітей. Комфортне проживання для сімей із дітьми та великих компаній.",
-		"price": "",
-		"image": "/room/room-3.webp",
-		"imageAlt": "Сімейний номер у готелі Kamelot Тернопіль",
-		"size": "",
-		"occupancy": "3–4 особи",
-		"bed": "Кілька спальних місць",
-		"bathroom": "Ванна кімната",
+		"slug": "family-standard",
+		"name": "Family Standard",
+		"description": "A larger room with multiple beds, designed to accommodate families and small groups comfortably.",
+		"price": "від UAH 1400/night",
+		"image": "/room/room-6.webp",
+		"imageAlt": "Family room with multiple sleeping areas",
+		"size": "35 m2",
+		"occupancy": "Up to 3–4 guests",
+		"bed": "1 double bed + 1–2 single beds",
+		"bathroom": "Private bathroom",
 		"body": [
-			"Сімейний номер Kamelot розрахований на проживання сім'ї з дітьми або компанії до 4 осіб. Просторий і практичний.",
-			"Ціни та наявність уточнюйте при бронюванні."
+			"This room is perfect for families and groups who want to stay together without compromising on comfort.",
+			"Extra space, multiple sleeping arrangements, and family-friendly amenities make it an ideal choice for group stays."
 		],
-		"amenities": [
-			"Кілька спальних місць",
-			"Ванна кімната",
-			"Біла постільна білизна",
-			"Рушники",
-			"Косметика та фен",
-			"Wi-Fi",
-			"Охоронне паркування"
-		]
+		"amenities": ["Wi-Fi", "Air conditioning", "Bathroom", "Multiple beds", "Work area", "Towels", "Hygiene products"]
 	}
 ]

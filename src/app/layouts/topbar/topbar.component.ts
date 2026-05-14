@@ -5,7 +5,6 @@ import { LanguageService, TranslateDirective, TranslateService } from '@wawjs/ng
 import { ThemeService } from '@wawjs/ngx-ui';
 import type { Language } from '@wawjs/ngx-translate';
 import type { AppLanguage } from '../../../environments/environment.prod';
-import { companyProfile } from '../../feature/company/company.data';
 
 @Component({
 	selector: 'app-topbar',
@@ -20,7 +19,6 @@ export class TopbarComponent {
 	private readonly _themeService = inject(ThemeService);
 	private readonly _router = inject(Router);
 
-	protected readonly company = companyProfile;
 	protected readonly mode = computed(() => this._themeService.mode() ?? 'light');
 	protected readonly languageMenuOpen = signal(false);
 	protected readonly languages = computed(() =>

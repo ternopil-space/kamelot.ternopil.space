@@ -1,5 +1,6 @@
 import { isPlatformBrowser, NgOptimizedImage } from '@angular/common';
 import { ChangeDetectionStrategy, Component, effect, inject, PLATFORM_ID, signal } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { LanguageService, TranslateDirective, TranslateService } from '@wawjs/ngx-translate';
 import spaData from '../../../data/spa.json';
 
@@ -39,7 +40,7 @@ interface SpaPageData {
 const SPA_TRANSLATION_PATH = '/i18n/spa';
 
 @Component({
-	imports: [NgOptimizedImage, TranslateDirective],
+	imports: [NgOptimizedImage, RouterLink, TranslateDirective],
 	templateUrl: './spa.component.html',
 	styleUrl: './spa.component.scss',
 	changeDetection: ChangeDetectionStrategy.OnPush,

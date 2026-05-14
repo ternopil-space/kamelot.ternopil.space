@@ -8,14 +8,15 @@ const outputDir = path.join(rootDir, 'dist/app/browser');
 
 const staticRoutes = [
 	'/',
-	'/rooms',
+	'/about',
 	'/menu',
+	'/rooms',
 	'/spa',
 	'/events',
+	'/questions',
 	'/gallery',
-	'/about',
-	'/socials',
 	'/navigation',
+	'/contacts',
 ];
 
 const company = await readJson('src/data/company.json');

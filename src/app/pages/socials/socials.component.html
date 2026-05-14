@@ -6,13 +6,20 @@
 			<p
 				class="text-[12px] font-semibold uppercase tracking-[0.18em] text-[var(--c-secondary)]"
 			>
-				<span [translate]="'Контакти'">{{ 'Контакти' }}</span>
+				<span [translate]="'Contacts'">{{ 'Contacts' }}</span>
 			</p>
 			<h1 class="mt-2 text-[1.8rem] font-semibold leading-9 text-[var(--c-text-secondary)]">
-				Kontakti Kamelot
+				<span [translate]="'Kamelot contact details'">{{
+					'Kamelot contact details'
+				}}</span>
 			</h1>
 			<p class="mt-2 max-w-[42rem] text-sm leading-6 text-[var(--c-text-muted)]">
-				Зв'яжіться з нами для бронювання номерів, резервування столика, замовлення послуг SPA або організації конференцій та банкетів.
+				<span
+					[translate]="'Phone, email, address, and social media for Kamelot hotel-restaurant complex in Ternopil.'"
+					>{{
+						'Phone, email, address, and social media for Kamelot hotel-restaurant complex in Ternopil.'
+					}}</span
+				>
 			</p>
 		</div>
 
@@ -20,9 +27,9 @@
 			<div class="space-y-4">
 				<a
 					class="contact-card block rounded-[1.1rem] border border-[var(--c-border)] bg-[var(--c-bg-primary)] p-4 shadow-[var(--shadow-sm)] transition-transform duration-200 hover:-translate-y-0.5"
-					href="tel:+380673545686"
+					href="tel:+380673455686"
 					translate
-					[translate]="{ ariaLabel: 'Зателефонувати до Kamelot' }"
+					[translate]="{ ariaLabel: 'Call Kamelot hotel' }"
 				>
 					<div class="flex items-start gap-4">
 						<span
@@ -36,13 +43,21 @@
 							<p
 								class="text-[12px] font-semibold uppercase tracking-[0.18em] text-[var(--c-secondary)]"
 							>
-								<span [translate]="'Готель та SPA'">{{ 'Готель та SPA' }}</span>
+								<span [translate]="'Hotel and SPA'">{{ 'Hotel and SPA' }}</span>
 							</p>
 							<p class="mt-2 text-lg font-semibold text-[var(--c-text-secondary)]">
 								+38 067 354 56 86
 							</p>
-							<p class="mt-2 text-sm font-semibold text-[var(--c-text-secondary)]">
+							<p class="mt-1 text-sm text-[var(--c-text-muted)]">
 								+38 0352 51 47 47
+							</p>
+							<p class="mt-2 text-sm leading-6 text-[var(--c-text-muted)]">
+								<span
+									[translate]="'Reservations and SPA bookings'"
+									>{{
+										'Reservations and SPA bookings'
+									}}</span
+								>
 							</p>
 						</div>
 					</div>
@@ -52,7 +67,7 @@
 					class="contact-card block rounded-[1.1rem] border border-[var(--c-border)] bg-[var(--c-bg-primary)] p-4 shadow-[var(--shadow-sm)] transition-transform duration-200 hover:-translate-y-0.5"
 					href="tel:+380673508944"
 					translate
-					[translate]="{ ariaLabel: 'Зателефонувати до ресторану' }"
+					[translate]="{ ariaLabel: 'Call Kamelot restaurant' }"
 				>
 					<div class="flex items-start gap-4">
 						<span
@@ -66,42 +81,21 @@
 							<p
 								class="text-[12px] font-semibold uppercase tracking-[0.18em] text-[var(--c-secondary)]"
 							>
-								<span [translate]="'Ресторан і конференції'">{{ 'Ресторан і конференції' }}</span>
+								<span [translate]="'Restaurant and conferences'">{{ 'Restaurant and conferences' }}</span>
 							</p>
 							<p class="mt-2 text-lg font-semibold text-[var(--c-text-secondary)]">
 								+38 067 350 89 44
 							</p>
-							<p class="mt-2 text-sm font-semibold text-[var(--c-text-secondary)]">
+							<p class="mt-1 text-sm text-[var(--c-text-muted)]">
 								+38 067 200 48 04
 							</p>
-						</div>
-					</div>
-				</a>
-
-				<a
-					class="contact-card block rounded-[1.1rem] border border-[var(--c-border)] bg-[var(--c-bg-primary)] p-4 shadow-[var(--shadow-sm)] transition-transform duration-200 hover:-translate-y-0.5"
-					href="mailto:office@hotel-kamelot.te.ua"
-					translate
-					[translate]="{ ariaLabel: 'Email готелю' }"
-				>
-					<div class="flex items-start gap-4">
-						<span
-							class="icon-wrap mt-1 inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-full text-xl font-semibold"
-							aria-hidden="true"
-						>
-							@
-						</span>
-
-						<div class="min-w-0">
-							<p
-								class="text-[12px] font-semibold uppercase tracking-[0.18em] text-[var(--c-secondary)]"
-							>
-								<span [translate]="'Email готелю'">{{ 'Email готелю' }}</span>
-							</p>
-							<p
-								class="mt-2 break-all text-lg font-semibold text-[var(--c-text-secondary)]"
-							>
-								office@hotel-kamelot.te.ua
+							<p class="mt-2 text-sm leading-6 text-[var(--c-text-muted)]">
+								<span
+									[translate]="'Dining reservations and event inquiries'"
+									>{{
+										'Dining reservations and event inquiries'
+									}}</span
+								>
 							</p>
 						</div>
 					</div>
@@ -109,40 +103,11 @@
 
 				<a
 					class="contact-card block rounded-[1.1rem] border border-[var(--c-border)] bg-[var(--c-bg-primary)] p-4 shadow-[var(--shadow-sm)] transition-transform duration-200 hover:-translate-y-0.5"
-					href="mailto:admin@hotel-kamelot.te.ua"
-					translate
-					[translate]="{ ariaLabel: 'Email ресторану' }"
-				>
-					<div class="flex items-start gap-4">
-						<span
-							class="icon-wrap mt-1 inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-full text-xl font-semibold"
-							aria-hidden="true"
-						>
-							@
-						</span>
-
-						<div class="min-w-0">
-							<p
-								class="text-[12px] font-semibold uppercase tracking-[0.18em] text-[var(--c-secondary)]"
-							>
-								<span [translate]="'Email ресторану'">{{ 'Email ресторану' }}</span>
-							</p>
-							<p
-								class="mt-2 break-all text-lg font-semibold text-[var(--c-text-secondary)]"
-							>
-								admin@hotel-kamelot.te.ua
-							</p>
-						</div>
-					</div>
-				</a>
-
-				<a
-					class="contact-card block rounded-[1.1rem] border border-[var(--c-border)] bg-[var(--c-bg-primary)] p-4 shadow-[var(--shadow-sm)] transition-transform duration-200 hover:-translate-y-0.5"
-					href="https://maps.app.goo.gl/j1U6vA6FGFnpSzvZA"
+					href="https://maps.google.com/?q=49.5329361,25.625287"
 					target="_blank"
 					rel="noreferrer nofollow"
 					translate
-					[translate]="{ ariaLabel: 'Маршрут до Kamelot' }"
+					[translate]="{ ariaLabel: 'Open Kamelot address on the map' }"
 				>
 					<div class="flex items-start gap-4">
 						<span
@@ -156,15 +121,20 @@
 							<p
 								class="text-[12px] font-semibold uppercase tracking-[0.18em] text-[var(--c-secondary)]"
 							>
-								<span [translate]="'Адреса'">{{ 'Адреса' }}</span>
+								<span [translate]="'Address'">{{ 'Address' }}</span>
 							</p>
 							<p
 								class="mt-2 text-lg font-semibold leading-7 text-[var(--c-text-secondary)]"
 							>
-								м. Тернопіль, вул. Об'їзна, 6к
+								м. Тернопіль<br/>вул. Об'їзна, 6к
 							</p>
 							<p class="mt-2 text-sm leading-6 text-[var(--c-text-muted)]">
-								<span [translate]="'Відкрити в Google Maps'">{{ 'Відкрити в Google Maps' }}</span>
+								<span
+									[translate]="'About 2 km from city center, easily accessible by car and public transport.'"
+									>{{
+										'About 2 km from city center, easily accessible by car and public transport.'
+									}}</span
+								>
 							</p>
 						</div>
 					</div>
@@ -178,7 +148,7 @@
 				<div class="relative text-center">
 					<img
 						class="mx-auto h-auto w-[11rem] drop-shadow-[0_14px_30px_rgba(0,0,0,0.16)] sm:w-[12.5rem]"
-						[ngSrc]="company.siteUrl + '/logo.webp'"
+						ngSrc="logo.webp"
 						alt="Kamelot"
 						width="720"
 						height="720"
@@ -192,30 +162,53 @@
 				</div>
 			</div>
 
-			<div class="space-y-4">
-				<!-- Right column for additional info -->
+			<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
+				<a
+					class="contact-card block rounded-[1.1rem] border border-[var(--c-border)] bg-[var(--c-bg-primary)] p-4 shadow-[var(--shadow-sm)] transition-transform duration-200 hover:-translate-y-0.5"
+					href="mailto:office@hotel-kamelot.te.ua"
+					translate
+					[translate]="{ ariaLabel: 'Email Kamelot hotel' }"
+				>
+					<p class="text-sm font-semibold text-[var(--c-text-secondary)]">
+						<span [translate]="'Hotel email'">{{ 'Hotel email' }}</span>
+					</p>
+					<p class="mt-2 text-sm leading-6 text-[var(--c-text-muted)]">
+						office@hotel-kamelot.te.ua
+					</p>
+				</a>
+
+				<a
+					class="contact-card block rounded-[1.1rem] border border-[var(--c-border)] bg-[var(--c-bg-primary)] p-4 shadow-[var(--shadow-sm)] transition-transform duration-200 hover:-translate-y-0.5"
+					href="mailto:admin@hotel-kamelot.te.ua"
+					translate
+					[translate]="{ ariaLabel: 'Email Kamelot conference' }"
+				>
+					<p class="text-sm font-semibold text-[var(--c-text-secondary)]">
+						<span [translate]="'Events and conferences'">{{ 'Events and conferences' }}</span>
+					</p>
+					<p class="mt-2 text-sm leading-6 text-[var(--c-text-muted)]">
+						admin@hotel-kamelot.te.ua
+					</p>
+				</a>
 			</div>
 		</div>
 
 		<div class="border-t border-[var(--c-border)] px-4 py-6 sm:px-6 lg:px-8">
-			<p class="mb-4 text-[12px] font-semibold uppercase tracking-[0.18em] text-[var(--c-secondary)]">
-				<span [translate]="'Соціальні мережі'">{{ 'Соціальні мережі' }}</span>
-			</p>
 			<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-2">
 				<a
 					class="social-card flex min-h-[9rem] flex-col justify-between rounded-[1.1rem] border border-[var(--c-border)] bg-[var(--c-bg-primary)] p-4 shadow-[var(--shadow-sm)] transition-transform duration-200 hover:-translate-y-0.5"
-					href="https://www.facebook.com/kamelot.ternopil"
+					href="https://www.facebook.com/kamelotternopil"
 					target="_blank"
 					rel="noreferrer nofollow"
 					translate
-					[translate]="{ ariaLabel: 'Відкрити Facebook Kamelot' }"
+					[translate]="{ ariaLabel: 'Open Kamelot Facebook' }"
 				>
 					<p
 						class="text-[12px] font-semibold uppercase tracking-[0.18em] text-[var(--c-secondary)]"
 					>
 						Facebook
 					</p>
-					<p class="mt-3 text-sm leading-6 text-[var(--c-text-muted)]">kamelot.ternopil</p>
+					<p class="mt-3 text-sm leading-6 text-[var(--c-text-muted)]">Kamelot Ternopil</p>
 				</a>
 
 				<a
@@ -224,7 +217,7 @@
 					target="_blank"
 					rel="noreferrer nofollow"
 					translate
-					[translate]="{ ariaLabel: 'Відкрити Instagram Kamelot' }"
+					[translate]="{ ariaLabel: 'Open Kamelot Instagram' }"
 				>
 					<p
 						class="text-[12px] font-semibold uppercase tracking-[0.18em] text-[var(--c-secondary)]"

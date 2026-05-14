@@ -10,108 +10,103 @@
 	"address": "м. Тернопіль, вул. Об'їзна, 6к",
 	"defaultSeo": {
 		"title": "Kamelot — готельно-ресторанний комплекс у Тернополі",
-		"description": "Готельно-ресторанний комплекс Kamelot у Тернополі: готель, ресторан, SPA-зона та конференц-зали. Зручне розташування, безкоштовне охоронне паркування, цілодобовий ресепшн.",
+		"description": "Kamелot — готель, ресторан та SPA комплекс у Тернополі. Номери, сніданки, конференц-залу, банкети та релаксація на одному місці.",
 		"keywords": [
-			"Kamelot",
 			"готель Тернопіль",
-			"ресторан Тернопіль",
-			"SPA Тернопіль",
-			"конференц-зал Тернопіль",
-			"банкет Тернопіль",
-			"вул. Об'їзна"
+			"Kamelot",
+			"номери",
+			"ресторан",
+			"SPA",
+			"конференц-зал",
+			"банкети",
+			"готельно-ресторанний комплекс",
+			"Ternopil hotel"
 		],
 		"author": "Kamelot",
 		"robots": "index, follow",
-		"image": "/gallery/demo-1.webp",
+		"image": "/logo.webp",
 		"type": "website",
 		"twitterCard": "summary_large_image"
 	},
 	"pageSeo": {
 		"/": {
-			"title": "Kamelot Тернопіль — готельно-ресторанний комплекс, SPA та конференц-зали",
-			"description": "Комфортне проживання, ресторан з українською та європейською кухнею, SPA та конференц-зали у Тернополі. Забронюйте номер або стіл.",
-			"image": "/gallery/demo-1.webp"
-		},
-		"/about": {
-			"title": "Про готель Kamelot у Тернополі — готельно-ресторанний комплекс",
-			"description": "Готельно-ресторанний комплекс Kamelot у Тернополі: 6 категорій номерів, ресторан, SPA-зона, конференц-зали, охоронне паркування та цілодобовий ресепшн.",
-			"image": "/gallery/demo-2.webp"
+			"title": "Kamelot — готельно-ресторанний комплекс у Тернополі",
+			"description": "Готель Kamelot у Тернополі: номери, ресторан із сніданками та подіями, SPA зона та конференц-залу. Забронюйте номер онлайн.",
+			"image": "/logo.webp"
 		},
 		"/rooms": {
-			"title": "Номери готелю Kamelot Тернопіль — вул. Об'їзна, 6к",
-			"description": "6 категорій номерів: Економ мансарда, Стандарт Твін, Стандарт Дабл, Стандарт з ванною, Півлюкс, Стандарт сімейний. Цілодобовий ресепшн, паркування.",
+			"title": "Номери готелю Kamelot | Забронюйте онлайн",
+			"description": "6 категорій номерів у готелі Kamelot: від економ-мансарди до півлюкса. Вся інформація про умови, зручності та ціни.",
 			"image": "/room/room-1.webp"
 		},
+		"/room": {
+			"title": "Номер готелю Kamelot",
+			"description": "Детальна інформація про номер: розмір, зручності, ціна та можливість бронювання онлайн."
+		},
 		"/menu": {
-			"title": "Ресторан Kamelot у Тернополі — банкети, бізнес-ланчі, весілля",
-			"description": "Ресторан Kamelot у Тернополі: українська та європейська кухня, сніданки, бізнес-ланчі, банкети, весілля, корпоративи. Рум-сервіс для гостей готелю.",
-			"image": "/item/homemade-syrnyky-with-sour-cream.webp"
+			"title": "Меню ресторану Kamelot | Сніданки, гриль, десерти",
+			"description": "Меню ресторану Kamelot: сніданки, гріль-страви, десерти та напої. Зручна замовлення для проживаючих гостей та відвідувачів.",
+			"image": "/menu-placeholder.webp"
+		},
+		"/dish": {
+			"title": "Страва з меню ресторану Kamelot",
+			"description": "Детальна інформація про страву: склад, алергени, калорійність та рекомендовані пари."
+		},
+		"/about": {
+			"title": "Про Kamelot | Готель, ресторан та SPA у Тернополі",
+			"description": "Історія та цінності Kamelot: готівка для проживання, ресторан для їдення, SPA для релаксації. Все на одному місці у Тернополі.",
+			"image": "/about-placeholder.webp"
 		},
 		"/spa": {
-			"title": "SPA та сауни Kamelot Тернопіль — цілодобово",
-			"description": "SPA-зона Kamelot: сауна з басейном, велика сауна, контрастний басейн та масаж шиї. Працює цілодобово. Безкоштовне паркування.",
-			"image": "/gallery/demo-3.webp"
+			"title": "SPA Kamelot | Фінська сауна, басейн, зона відпочинку",
+			"description": "SPA зона Kamelot: фінська сауна, басейн із гідромасажем, зона контрастних процедур та відпочинку. Відкрито 24/7.",
+			"image": "/spa-placeholder.webp"
 		},
 		"/events": {
-			"title": "Конференц-зали Kamelot Тернопіль — події, тренінги, банкети",
-			"description": "Конференц-зал (90 гостей), переговорна кімната (20 гостей), літні альтанки (35 гостей). Проектор, мікрофони, Wi-Fi, паркування.",
-			"image": "/gallery/demo-2.webp"
+			"title": "Конференції та банкети у Kamelot | Aренда залів",
+			"description": "Проведіть конференцію, весілля або корпоратив у Kamelot: конференц-зал на 90 осіб, банкетна зала, літні альтанки. Повний спектр послуг.",
+			"image": "/events-placeholder.webp"
 		},
-		"/gallery": {
-			"title": "Галерея Kamelot Тернопіль — готель, ресторан, SPA",
-			"description": "Фотогалерея готельно-ресторанного комплексу Kamelot у Тернополі: номери, ресторан, SPA, конференц-зали, тераса.",
-			"image": "/gallery/demo-1.webp"
-		},
-		"/socials": {
-			"title": "Контакти Kamelot Тернопіль — адреса, телефони, маршрут",
-			"description": "Контакти Kamelot: м. Тернопіль, вул. Об'їзна, 6к. Телефони готелю та ресторану, email, Facebook та Instagram.",
-			"image": "/gallery/demo-1.webp"
-		},
-		"/navigation": {
-			"robots": "noindex, follow"
-		},
-		"/favorites": {
-			"robots": "noindex, follow"
-		},
-		"/discounts": {
-			"robots": "noindex, follow"
-		},
-		"/loyalty": {
-			"robots": "noindex, follow"
-		},
-		"/articles": {
-			"robots": "noindex, follow"
-		},
-		"/quests": {
-			"robots": "noindex, follow"
+		"/event": {
+			"title": "Тип заходу у Kamelot",
+			"description": "Детальна інформація про організацію заходу: місце проведення, ємність залу, послуги та умови бронювання."
 		},
 		"/questions": {
-			"robots": "noindex, follow"
+			"title": "Поширені запитання | Kamelot",
+			"description": "Відповіді на запитання про бронювання номерів, ресторану, SPA, конференц-залу та інші сервіси Kamelot.",
+			"image": "/logo.webp"
 		},
-		"/rules": {
-			"robots": "noindex, follow"
+		"/gallery": {
+			"title": "Галерея | Kamelot",
+			"description": "Фото інтер'єру номерів, ресторану, SPA та залу конференцій готелю Kamelot у Тернополі.",
+			"image": "/gallery-placeholder.webp"
 		},
-		"/reviews": {
-			"robots": "noindex, follow"
+		"/navigation": {
+			"title": "Навігація | Kamelot",
+			"description": "Швидкий доступ до всіх сторінок готелю Kamelot: номери, ресторан, SPA, конференції, контакти.",
+			"robots": "noindex, follow",
+			"image": "/logo.webp"
 		},
-		"/products": {
-			"robots": "noindex, follow"
+		"/contacts": {
+			"title": "Контакти Kamelot | Телефон, email, адреса",
+			"description": "Контакти Kamelot у Тернополі: телефони для замовлення номерів, ресторану та конференцій, email, адреса та соціальні мережі.",
+			"image": "/logo.webp"
 		},
-		"/jobs": {
-			"robots": "noindex, follow"
-		},
-		"/team": {
-			"robots": "noindex, follow"
+		"/favorites": {
+			"title": "Улюблені страви | Kamelot",
+			"description": "Ваші вибрані страви з меню ресторану Kamelot.",
+			"robots": "noindex, follow",
+			"image": "/menu-placeholder.webp"
 		}
 	},
 	"structuredData": {
 		"type": "LodgingBusiness",
 		"priceRange": "$$",
-		"servesCuisine": "Українська, Європейська",
-		"addressLocality": "Тернопіль",
+		"servesCuisine": "Ukrainian, European",
+		"addressLocality": "Ternopil",
 		"addressCountry": "UA",
 		"sameAs": [
-			"https://www.facebook.com/kamelot.ternopil",
+			"https://www.facebook.com/kamelotternopil",
 			"https://www.instagram.com/kamelot_ternopil"
 		]
 	}

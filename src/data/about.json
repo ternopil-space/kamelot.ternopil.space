@@ -1,75 +1,76 @@
 {
-	"eyebrow": "Про комплекс",
-	"title": "Kamelot — готельно-ресторанний комплекс у Тернополі",
-	"description": "Все необхідне для комфортного відпочинку, ділових зустрічей і урочистостей в одному місці: готель, ресторан, SPA-зона та конференц-зали в Тернополі.",
+	"eyebrow": "About us",
+	"title": "Hotel, restaurant and spa complex in Ternopil",
+	"description": "Kamelot is a modern, spacious hotel-restaurant complex in Ternopil, conveniently located about 2 km from the city center. Easy access by car and public transport.",
 	"tags": [
-		"Проживання та відпочинок",
-		"Банкети, весілля, дні народження",
-		"Конференції та ділові зустрічі"
+		"Hotel stays",
+		"Restaurant and banquets",
+		"SPA and relaxation"
 	],
 	"intro": {
-		"title": "Все необхідне в одному місці",
-		"text": "Готельно-ресторанний комплекс Kamelot розташований у Тернополі на вул. Об'їзна, 6к. Зручне розташування поряд з центром міста, безкоштовне охоронне паркування з відеоспостереженням, цілодобовий ресепшн і повний спектр послуг для гостей.",
-		"image": ""
+		"title": "Everything guests need in one place",
+		"text": "Kamelot combines hotel rooms, a restaurant with daily service, a 24/7 SPA zone, and conference facilities. Guests can book a comfortable room, enjoy meals in our restaurant, relax in the SPA, or host events and conferences with full support from our team.",
+		"image": "assets/images/about/intro.jpg"
 	},
 	"sections": [
 		{
 			"icon": "hotel",
-			"title": "Готель",
+			"title": "Hotel",
 			"items": [
-				"6 категорій номерів: Економ мансарда, Стандарт Твін, Стандарт Дабл, Стандарт з ванною, Півлюкс, Стандарт сімейний",
-				"Біла постільна білизна, рушники, косметика, фен",
-				"Цілодобовий ресепшн",
-				"Лаундж-бар з панорамними вікнами",
-				"Безкоштовне охоронне паркування з відеоспостереженням"
+				"6 room categories: from economy mansard to half-suite",
+				"24-hour reception and guest support",
+				"Guarded and video-monitored parking",
+				"Wi-Fi, air conditioning, and essential room amenities",
+				"Breakfast buffet available for hotel guests"
 			]
 		},
 		{
 			"icon": "restaurant",
-			"title": "Ресторан",
+			"title": "Restaurant",
 			"items": [
-				"Українська та європейська кухня",
-				"Сніданки, бізнес-ланчі, вечері щодня",
-				"Банкети, весілля, дні народження, корпоративи",
-				"Безкоштовний рум-сервіс для гостей готелю",
-				"Вишуканий інтер'єр, панорамні вікна, швидкий Wi-Fi"
+				"Open daily 7:30 – 22:00",
+				"Breakfast, lunch, and dinner service",
+				"Ukrainian and European cuisine",
+				"Banquets, buffets, and group menus available",
+				"High-speed Wi-Fi and comfortable seating"
 			]
 		},
 		{
-			"icon": "spa",
-			"title": "SPA-зона",
+			"icon": "celebration",
+			"title": "Banquet halls",
 			"items": [
-				"Сауна з басейном, велика сауна з басейнами",
-				"Контрастний басейн та масаж шиї",
-				"Зона відпочинку з ТВ та Wi-Fi",
-				"Цілодобова робота SPA"
+				"Conference hall for up to 90 guests",
+				"Meeting room for up to 20 guests",
+				"Summer gazebos for up to 35 guests",
+				"Support with seating, menu planning, and timing",
+				"Suitable for weddings, corporate events, and celebrations"
 			]
 		},
 		{
 			"icon": "groups",
-			"title": "Конференції та події",
+			"title": "Events and conferences",
 			"items": [
-				"Конференц-зал до 90 гостей",
-				"Переговорна кімната до 20 гостей",
-				"Літні альтанки до 35 гостей",
-				"Проектор, екран, мікрофони, акустика, фліп-чарт",
-				"Організація конференцій, тренінгів, презентацій, банкетів"
+				"Multimedia projector, screen, microphones, and acoustics",
+				"Flip chart, stationery, and Wi-Fi",
+				"Coffee breaks, lunches, and dinners on request",
+				"Professional support for presentations and training",
+				"Flexible setup for various event formats"
 			]
 		},
 		{
-			"icon": "location_on",
-			"title": "Розташування та інфраструктура",
+			"icon": "spa",
+			"title": "SPA zone",
 			"items": [
-				"м. Тернопіль, вул. Об'їзна, 6к",
-				"Зручний під'їзд для автомобілів",
-				"Близько 2 км до центру Тернополя",
-				"Доступний громадський транспорт",
-				"Безкоштовне охоронне паркування"
+				"Open 24/7 for guests and visitors",
+				"Finnish steam room and sauna options",
+				"Pool with counter-current and neck massage",
+				"Contrast water pool and rest room",
+				"Satellite TV and Wi-Fi available"
 			]
 		}
 	],
 	"service": {
-		"title": "Наш сервіс",
-		"text": "Команда Kamelot готова допомогти вам спланувати проживання, бронювання ресторану, організацію банкету чи конференції. Зателефонуйте нам або надішліть запит на email."
+		"title": "Our service",
+		"text": "Our team is dedicated to making every visit comfortable, pleasant, and memorable. Whether you are staying for a room, dining at our restaurant, enjoying the SPA, or organizing an event, we pay attention to every detail and ensure your experience reflects our hospitality values."
 	}
 }

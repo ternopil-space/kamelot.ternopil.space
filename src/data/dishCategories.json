@@ -1,62 +1,26 @@
 [
 	{
-		"name": "Їжа",
-		"description": "Страви ресторану Kamelot",
+		"name": "Breakfast",
+		"description": "Start your day with our selection of breakfast dishes and hot drinks",
 		"parent": "",
-		"slug": "food"
+		"slug": "breakfast"
 	},
 	{
-		"name": "Напої",
-		"description": "Напої",
+		"name": "Grill",
+		"description": "Grilled specialties and meat dishes prepared fresh to order",
 		"parent": "",
-		"slug": "drinks"
-	},
-	{
-		"name": "Сніданки",
-		"description": "Сніданки та легкі закуски",
-		"parent": "food",
-		"slug": "breakfasts"
-	},
-	{
-		"name": "Перші страви",
-		"description": "Супи та перші страви",
-		"parent": "food",
-		"slug": "soups"
-	},
-	{
-		"name": "Салати",
-		"description": "Салати та закуски",
-		"parent": "food",
-		"slug": "salads"
-	},
-	{
-		"name": "Риба",
-		"description": "Рибні страви",
-		"parent": "food",
-		"slug": "fish"
-	},
-	{
-		"name": "Гарячі страви",
-		"description": "Основні страви",
-		"parent": "food",
-		"slug": "mains"
-	},
-	{
-		"name": "Гриль",
-		"description": "Страви на грилі",
-		"parent": "food",
 		"slug": "grill"
 	},
 	{
-		"name": "Десерти",
-		"description": "Десерти та солодкі страви",
-		"parent": "food",
+		"name": "Desserts",
+		"description": "Sweet treats and desserts to finish your meal",
+		"parent": "",
 		"slug": "desserts"
 	},
 	{
-		"name": "Кава",
-		"description": "Гарячі та холодні напої",
-		"parent": "drinks",
-		"slug": "coffee"
+		"name": "Drinks",
+		"description": "Selection of beverages and drinks",
+		"parent": "",
+		"slug": "drinks"
 	}
 ]

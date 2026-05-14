@@ -1,15 +1,22 @@
 import { NgOptimizedImage } from '@angular/common';
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, effect, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { TranslateDirective } from '@wawjs/ngx-translate';
 import { companyProfile } from '../../feature/company/company.data';
+import { EventService } from '../../feature/event/event.service';
+import { ReviewService } from '../../feature/review/review.service';
+import { RoomService } from '../../feature/room/room.service';
 
-type ServiceCard = {
-	icon: string;
+type FeaturePreview = {
+	eyebrow: string;
 	title: string;
 	summary: string;
-	route: string;
-	label: string;
+	meta?: string;
+	itemRoute: string;
+	allRoute: string;
+	seeAllLabel: string;
+	imageSrc?: string;
+	imageAlt?: string;
 };
 
 @Component({
@@ -19,43 +26,66 @@ type ServiceCard = {
 	changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class HomeComponent {
+	private readonly _eventService = inject(EventService);
+	private readonly _reviewService = inject(ReviewService);
+	private readonly _roomService = inject(RoomService);
+
 	protected readonly company = companyProfile;
-	protected readonly services: ServiceCard[] = [
-		{
-			icon: 'hotel',
-			title: 'Готель',
-			summary: '6 категорій комфортних номерів, цілодобовий ресепшн, безкоштовне паркування',
-			route: '/rooms',
-			label: 'Переглянути номери',
-		},
-		{
-			icon: 'restaurant_menu',
-			title: 'Ресторан',
-			summary: 'Українська та європейська кухня, сніданки, бізнес-ланчі, банкети, рум-сервіс',
-			route: '/menu',
-			label: 'Переглянути меню',
-		},
-		{
-			icon: 'spa',
-			title: 'SPA',
-			summary: 'Сауна з басейном, велика сауна, контрастний басейн та масаж. Цілодобово.',
-			route: '/spa',
-			label: 'Дізнатись більше',
-		},
-		{
-			icon: 'event_available',
-			title: 'Конференції та банкети',
-			summary: 'Конференц-зал, переговорна кімната, літні альтанки. Обладнання, Wi-Fi, паркування.',
-			route: '/events',
-			label: 'Дізнатись більше',
-		},
+	protected readonly horecaHighlights = [
+		'Comfortable hotel rooms, a daily restaurant with breakfast service, and a 24/7 SPA zone all in one location.',
+		'Conference halls, banquet spaces, and summer gazebos for hosting corporate events, weddings, and celebrations.',
+		'Convenient city location with secure parking, Wi-Fi, and a professional team ready to support every guest.',
 	];
-	protected readonly benefits = [
-		'Охоронне паркування',
-		'Цілодобовий ресепшн',
-		'Рум-сервіс',
-		'Wi-Fi у всіх номерах',
-		'SPA 24/7',
-		'2 км від центру міста',
-	];
+	protected readonly featurePreviews = computed(() => {
+		const event = this._eventService.events()[0];
+		const review = this._reviewService.reviews()[0];
+		const room = this._roomService.rooms()[0];
+		const previews: Array<FeaturePreview | null> = [
+			room
+				? {
+						eyebrow: 'Room',
+						title: room.name,
+						summary: room.description,
+						meta: room.price,
+						itemRoute: `/room/${room.slug}`,
+						allRoute: '/rooms',
+						seeAllLabel: 'See all rooms',
+						imageSrc: room.image,
+						imageAlt: room.imageAlt,
+					}
+				: null,
+			event
+				? {
+						eyebrow: 'Event',
+						title: event.title,
+						summary: event.summary,
+						meta: event.dateLabel,
+						itemRoute: `/event/${event.slug}`,
+						allRoute: '/events',
+						seeAllLabel: 'See all events',
+					}
+				: null,
+			review
+				? {
+						eyebrow: 'Guest feedback',
+						title: review.title,
+						summary: review.body,
+						meta: review.author,
+						itemRoute: `/review/${review.slug}`,
+						allRoute: '/reviews',
+						seeAllLabel: 'See all reviews',
+					}
+				: null,
+		];
+
+		return previews.filter((preview): preview is FeaturePreview => preview !== null);
+	});
+
+	constructor() {
+		effect(() => {
+			this._eventService.loadTranslations();
+			this._reviewService.loadTranslations();
+			this._roomService.loadTranslations();
+		});
+	}
 }

@@ -31,11 +31,11 @@ export class App {
 	);
 
 	protected readonly navItems = [
-		{ label: 'Готель', icon: 'hotel', route: '/rooms', exact: true },
-		{ label: 'Ресторан', icon: 'restaurant_menu', route: '/menu', exact: true },
-		{ label: 'SPA', icon: 'spa', route: '/spa', exact: true },
-		{ label: 'Конференції', icon: 'event_available', route: '/events', exact: true },
-		{ label: 'Контакти', icon: 'contact_phone', route: '/socials', exact: true },
+		{ label: 'Nav', icon: 'navigation', route: '/navigation', exact: true },
+		{ label: 'Rooms', icon: 'hotel', route: '/rooms', exact: true },
+		{ label: 'Menu', icon: 'restaurant_menu', route: '/menu', exact: true },
+		{ label: 'Spa', icon: 'spa', route: '/spa', exact: true },
+		{ label: 'Contacts', icon: 'contacts', route: '/contacts', exact: true },
 	];
 
 	constructor() {
@@ -83,14 +83,16 @@ export class App {
 
 const _pageTitleKeys: Record<string, string> = {
 	'/': 'Kamelot',
-	'/menu': 'Ресторан',
-	'/about': 'Про комплекс',
-	'/spa': 'SPA',
-	'/rooms': 'Номери',
-	'/navigation': 'Навігація',
-	'/gallery': 'Галерея',
-	'/events': 'Конференції та банкети',
-	'/socials': 'Контакти',
+	'/menu': 'Menu',
+	'/about': 'About us',
+	'/spa': 'Spa',
+	'/favorites': 'Favorites',
+	'/rooms': 'Rooms',
+	'/navigation': 'Navigation',
+	'/gallery': 'Gallery',
+	'/events': 'Events',
+	'/questions': 'FAQ',
+	'/contacts': 'Contacts',
 };
 
 function _normalizeTitlePath(url: string): string {
