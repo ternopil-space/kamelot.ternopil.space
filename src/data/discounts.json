@@ -1,102 +1,102 @@
 [
 	{
-		"slug": "weekday-lunch-discount",
-		"title": "Weekday lunch discount",
-		"summary": "Save on a relaxed lunch visit from Monday to Friday.",
-		"description": "Guests receive a discount on selected lunch dishes during weekday service.",
-		"badge": "Popular offer",
-		"period": "Monday-Friday, 12:00-16:00",
-		"terms": "Offer applies to dine-in lunch orders and cannot be combined with other promotions.",
-		"ctaLabel": "Reserve a table",
+		"slug": "weekday-business-lunch",
+		"title": "Діловий обід на виході",
+		"summary": "Спеціальна ціна на вибрані страви в обідній час з понеділка по п'ятницю",
+		"description": "Гості отримують знижку на вибрані обідні страви під час робочого дня.",
+		"badge": "Популярна пропозиція",
+		"period": "Пн–Пт, 12:00–16:00",
+		"terms": "Пропозиція діє на вибрані ресторанні страви для їдения в залі і не може бути об'єднана з іншими акціями.",
+		"ctaLabel": "Забронювати столик",
 		"ctaUrl": "/socials",
 		"body": [
-			"Plan an easy midday visit with a lower-priced lunch selection prepared for regular weekday service.",
-			"The offer is designed for guests who want a quicker meal while still choosing from the restaurant's core dishes."
+			"Плануйте легкий обідній візит з нижчою ціною для бізнесменів та офісних працівників.",
+			"Пропозиція розроблена для гостей, які хочуть швидке харчування зі стабільною якістю основних страв."
 		],
 		"highlights": [
-			"Available every weekday during lunch hours",
-			"Applies to selected dine-in menu items",
-			"Simple terms guests can understand before ordering"
+			"Доступно кожний робочий день",
+			"Діє на вибрані страви меню",
+			"Прості умови для розуміння гостей"
 		]
 	},
 	{
-		"slug": "family-dinner-offer",
-		"title": "Family dinner offer",
-		"summary": "Enjoy a comfortable evening meal with a special offer for family visits.",
-		"description": "Families can receive a discount on selected dinner sets, shared dishes, or children’s menu items.",
-		"badge": "Family friendly",
-		"period": "Sunday-Thursday, 17:00-21:00",
-		"terms": "Offer applies to dine-in orders for groups with children and may depend on menu availability.",
-		"ctaLabel": "Book family dinner",
+		"slug": "weekend-family-package",
+		"title": "Сімейна вихідна пакет",
+		"summary": "Спеціальна пропозиція для сімей у вихідні дні з сімейним меню та розвагами для дітей",
+		"description": "Сім'ї можуть отримати знижку на вибрані набори страв, спільні блюда або меню для дітей.",
+		"badge": "Для сімей",
+		"period": "Сб–Нд, 11:00–21:00",
+		"terms": "Пропозиція діє на наявність місць у залі для груп із дітьми та залежить від наявності у меню.",
+		"ctaLabel": "Забронювати сімейний обід",
 		"ctaUrl": "/socials",
 		"body": [
-			"A family dinner should feel easy, warm, and comfortable for guests of different ages.",
-			"This offer helps families plan an evening visit with shared dishes, simple choices, and a more relaxed final bill."
+			"Сімейний обід повинен бути зручним, теплим та комфортним для гостей різних віків.",
+			"Ця пропозиція допомагає сім'ям спланувати вихідний візит зі спільними стравами, простим вибором та спокійнішим рахунком."
 		],
 		"highlights": [
-			"Good for parents visiting with children",
-			"Can apply to shared dishes or kids menu",
-			"Best for calm evening family meals"
+			"Добре для батьків з дітьми",
+			"Можна застосувати до спільних страв або дитячого меню",
+			"Ідеально для спокійних вечірних обідів"
 		]
 	},
 	{
-		"slug": "birthday-celebration-bonus",
-		"title": "Birthday celebration bonus",
-		"summary": "Make a birthday visit feel more special with a small bonus from the venue.",
-		"description": "Birthday guests may receive a complimentary dessert, drink, or discount when celebrating with a reservation.",
-		"badge": "Birthday bonus",
-		"period": "Available during birthday week",
-		"terms": "Guest may need to show proof of birthday. Offer applies with advance reservation and depends on venue rules.",
-		"ctaLabel": "Plan celebration",
-		"ctaUrl": "/socials",
+		"slug": "spa-monday-discount",
+		"title": "SPA у понеділок",
+		"summary": "Знижка 20% на всі SPA пакети в понеділок",
+		"description": "Знижка на оренду сауни, басейнів та SPA послуг кожного понеділка.",
+		"badge": "Знижка",
+		"period": "Кожний понеділок",
+		"terms": "Пропозиція діє на всі SPA послуги і басейни у понеділок протягом робочих годин.",
+		"ctaLabel": "Забронювати SPA",
+		"ctaUrl": "/spa",
 		"body": [
-			"A birthday does not always need a large banquet to feel memorable.",
-			"This bonus gives guests a simple reason to celebrate at the venue, whether they come for dinner, coffee, or a small gathering with friends."
+			"Розпочніть тиждень з розслаблення та спокійного часу для себе.",
+			"Знижка 20% на сауну, басейни та SPA послуги робить понеділок ідеальним днем для спокійного відпочинку."
 		],
 		"highlights": [
-			"Works for small and large celebrations",
-			"Can include dessert, drink, or discount",
-			"Advance reservation is recommended"
+			"20% знижка на всі SPA послуги",
+			"Понеділок – день розслаблення",
+			"Ідеально для індивідуального чи групового відпочинку"
 		]
 	},
 	{
-		"slug": "hotel-guest-restaurant-discount",
-		"title": "Hotel guest restaurant discount",
-		"summary": "Hotel guests can enjoy special prices in the restaurant during their stay.",
-		"description": "Guests staying at the hotel may receive a discount on selected restaurant orders, breakfasts, or drinks.",
-		"badge": "For hotel guests",
-		"period": "During active hotel stay",
-		"terms": "Offer applies only to registered hotel guests and selected restaurant items.",
-		"ctaLabel": "Book a room",
+		"slug": "birthday-bonus",
+		"title": "День народження – подарунок",
+		"summary": "Бонус до дня народження: комплімент від Камелота",
+		"description": "Гості, які святкують день народження, можуть отримати комплімент: нарізний напиток, десерт або знижку.",
+		"badge": "Для дня народження",
+		"period": "В день народження гостя",
+		"terms": "Гість повинен показати паспорт або документ, що підтверджує дату народження. Пропозиція діє при попередньому бронюванні.",
+		"ctaLabel": "Забронювати святкування",
+		"ctaUrl": "/socials",
+		"body": [
+			"День народження не завжди потребує великого банкету, щоб бути незабутнім.",
+			"Цей бонус дає гостям просту причину святкувати у Камелоті зі смаколиками, напоями та теплою атмосферою."
+		],
+		"highlights": [
+			"Працює для малих та великих святкувань",
+			"Може включати десерт, напиток або знижку",
+			"Попереднє бронювання рекомендується"
+		]
+	},
+	{
+		"slug": "hotel-guest-discount",
+		"title": "Знижка для гостей готелю",
+		"summary": "Гості готелю отримують спеціальну ціну в ресторані під час проживання",
+		"description": "Гості, які проживають у готелі, можуть отримати знижку на вибрані ресторанні страви, сніданки або напої.",
+		"badge": "Для гостей готелю",
+		"period": "Під час активного проживання",
+		"terms": "Пропозиція діє лише для зареєстрованих гостей готелю на вибрані ресторанні страви.",
+		"ctaLabel": "Забронювати номер",
 		"ctaUrl": "/rooms",
 		"body": [
-			"A hotel stay becomes more convenient when guests can enjoy food and drinks without leaving the property.",
-			"This discount connects accommodation and restaurant service, giving guests a simple benefit during their visit."
+			"Проживання у готелі стає більш зручним, коли гості можуть насолоджуватися їжею та напоями без виходу з готелю.",
+			"Ця знижка з'єднує проживання та ресторанне обслуговування, даючи гостям просту вигоду під час їхнього візиту."
 		],
 		"highlights": [
-			"Available for registered hotel guests",
-			"Useful for breakfast, lunch, or dinner",
-			"Encourages guests to dine on-site"
-		]
-	},
-	{
-		"slug": "coffee-and-dessert-combo",
-		"title": "Coffee and dessert combo",
-		"summary": "Take a small break with a special price for coffee and dessert together.",
-		"description": "Guests can order selected coffee and dessert combinations at a better price during quieter hours.",
-		"badge": "Coffee time",
-		"period": "Daily, 14:00-17:00",
-		"terms": "Offer applies to selected coffee and dessert combinations while available.",
-		"ctaLabel": "See contacts",
-		"ctaUrl": "/socials",
-		"body": [
-			"Coffee time is a simple way to turn an ordinary afternoon into a pleasant pause.",
-			"This combo is designed for guests who want a warm drink, a small dessert, and a comfortable table without planning a full meal."
-		],
-		"highlights": [
-			"Perfect for afternoon visits",
-			"Combines selected coffee and desserts",
-			"Good for cafes, restaurants, and hotel lounges"
+			"Доступна для зареєстрованих гостей готелю",
+			"Корисна для сніданків, обідів або вечерь",
+			"Спонукає гостей живитися на місці готелю"
 		]
 	}
 ]

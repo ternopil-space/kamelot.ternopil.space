@@ -8,29 +8,31 @@ const outputDir = path.join(rootDir, 'dist/app/browser');
 
 const staticRoutes = [
 	'/',
-	'/about',
-	'/menu',
+	'/favorites',
 	'/rooms',
-	'/spa',
-	'/events',
-	'/questions',
-	'/gallery',
 	'/navigation',
-	'/contacts',
+	'/gallery',
+	'/sales',
+	'/articles',
+	'/quests',
+	'/reviews',
+	'/events',
+	'/products',
+	'/jobs',
+	'/team',
+	'/socials',
 ];
 
 const company = await readJson('src/data/company.json');
 const dishes = await readJson('src/data/dishes.json');
-const rooms = await readJson('src/data/rooms.json');
-const events = await readJson('src/data/events.json');
+const articles = await readJson('src/data/articles.json');
 const siteUrl = trimTrailingSlash(company.siteUrl || 'https://example.com');
 const pageSeo = company.pageSeo ?? {};
 
 const routes = [
 	...staticRoutes.filter((route) => isIndexable(route, pageSeo)),
 	...toSlugRoutes('/dish', dishes),
-	...toSlugRoutes('/room', rooms),
-	...toSlugRoutes('/event', events),
+	...toSlugRoutes('/article', articles),
 ];
 const lastmod = new Date().toISOString().slice(0, 10);
 

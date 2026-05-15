@@ -1,76 +1,71 @@
 {
-	"eyebrow": "About us",
-	"title": "Hotel, restaurant and spa complex in Ternopil",
-	"description": "Kamelot is a modern, spacious hotel-restaurant complex in Ternopil, conveniently located about 2 km from the city center. Easy access by car and public transport.",
+	"eyebrow": "Про Камелот",
+	"title": "Готельно-ресторанний комплекс у Тернополі",
+	"description": "Сучасна просторіна база для проживання, харчування, зустрічей та сімейних святкувань з дружним обслуговуванням та практичними зручностями для гостей.",
 	"tags": [
-		"Hotel stays",
-		"Restaurant and banquets",
-		"SPA and relaxation"
+		"Сімейний та дружній відпочинок",
+		"Весілля, банкети та дні народження",
+		"Конференції та ділові зустрічі"
 	],
 	"intro": {
-		"title": "Everything guests need in one place",
-		"text": "Kamelot combines hotel rooms, a restaurant with daily service, a 24/7 SPA zone, and conference facilities. Guests can book a comfortable room, enjoy meals in our restaurant, relax in the SPA, or host events and conferences with full support from our team.",
+		"title": "Все, що потребує гість, в одному місці",
+		"text": "Комплекс Камелот поєднує гостинність, їжу, заходи та розслаблення в одному зручному місці. Гості можуть прийти на спокійний обід, забронювати номер, святкувати важливу дату або організувати ділову зустріч з підтримкою нашої команди.",
 		"image": "assets/images/about/intro.jpg"
 	},
 	"sections": [
 		{
 			"icon": "hotel",
-			"title": "Hotel",
+			"title": "Готель",
 			"items": [
-				"6 room categories: from economy mansard to half-suite",
-				"24-hour reception and guest support",
-				"Guarded and video-monitored parking",
-				"Wi-Fi, air conditioning, and essential room amenities",
-				"Breakfast buffet available for hotel guests"
+				"Комфортні номери для короткострокового та довгострокового проживання",
+				"Wi-Fi, кондиціонування повітря та основні зручності",
+				"Безпечне паркування для гостей",
+				"24-годинна рецепція та підтримка гостей"
 			]
 		},
 		{
 			"icon": "restaurant",
-			"title": "Restaurant",
+			"title": "Ресторан",
 			"items": [
-				"Open daily 7:30 – 22:00",
-				"Breakfast, lunch, and dinner service",
-				"Ukrainian and European cuisine",
-				"Banquets, buffets, and group menus available",
-				"High-speed Wi-Fi and comfortable seating"
+				"Щоденне обслуговування сніданків, обідів та вечерь",
+				"Українська та європейська кухня",
+				"Гриль та спеціальні страви",
+				"Послуга номеру для гостей готелю"
 			]
 		},
 		{
 			"icon": "celebration",
-			"title": "Banquet halls",
+			"title": "Конференц-зали",
 			"items": [
-				"Conference hall for up to 90 guests",
-				"Meeting room for up to 20 guests",
-				"Summer gazebos for up to 35 guests",
-				"Support with seating, menu planning, and timing",
-				"Suitable for weddings, corporate events, and celebrations"
+				"Простір для весіль, днів народження та сімейних подій",
+				"Спеціальне банкетне меню та опції",
+				"Підтримка з розташуванням столів та часом",
+				"Атмосфера, придатна для приватних святкувань"
 			]
 		},
 		{
 			"icon": "groups",
-			"title": "Events and conferences",
+			"title": "Eventos та конференції",
 			"items": [
-				"Multimedia projector, screen, microphones, and acoustics",
-				"Flip chart, stationery, and Wi-Fi",
-				"Coffee breaks, lunches, and dinners on request",
-				"Professional support for presentations and training",
-				"Flexible setup for various event formats"
+				"Простір для ділових зустрічей та презентацій",
+				"Кава, сніданки, обіди та вечері за замовленням",
+				"Проектор, мікрофони, Wi-Fi та техніка",
+				"Гнучка конфігурація для малих та середніх груп"
 			]
 		},
 		{
 			"icon": "spa",
-			"title": "SPA zone",
+			"title": "SPA та сауна",
 			"items": [
-				"Open 24/7 for guests and visitors",
-				"Finnish steam room and sauna options",
-				"Pool with counter-current and neck massage",
-				"Contrast water pool and rest room",
-				"Satellite TV and Wi-Fi available"
+				"Цілодобова SPA зона для гостей",
+				"Сауна, басейни, гідромасаж та релаксація",
+				"Придатна для спокійного відпочинку після роботи або подорожі",
+				"Сімейні та групові пакети"
 			]
 		}
 	],
 	"service": {
-		"title": "Our service",
-		"text": "Our team is dedicated to making every visit comfortable, pleasant, and memorable. Whether you are staying for a room, dining at our restaurant, enjoying the SPA, or organizing an event, we pay attention to every detail and ensure your experience reflects our hospitality values."
+		"title": "Наша послуга",
+		"text": "Наша команда допомагає гостям спланувати своє проживання, обід, святкування або зустріч з увагою до комфорту, часу та важливих деталей."
 	}
 }

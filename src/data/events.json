@@ -1,94 +1,118 @@
 [
 	{
-		"slug": "conference-training",
-		"title": "Conferences and trainings",
-		"summary": "Host professional events in our equipped conference hall with capacity for up to 90 guests. Suitable for corporate presentations, training sessions, and seminars.",
-		"dateLabel": "Available year-round",
-		"timeLabel": "Flexible scheduling",
-		"location": "Conference hall Kamelot (90-seat capacity)",
-		"format": "Conferences, trainings, presentations",
-		"capacity": "Up to 90 guests",
-		"ctaLabel": "Arrange your conference",
-		"ctaHref": "/contacts",
+		"slug": "wedding-reception",
+		"title": "Весільне святкування",
+		"summary": "Банкетний зал для весіль з розраховуванням наповнення на 90 гостей, персональним обслуговуванням та кухнею",
+		"dateLabel": "Залежно від дати",
+		"timeLabel": "18:00+",
+		"location": "Конференц-зал (90 осіб)",
+		"format": "Весільний банкет",
+		"capacity": "До 90 гостей",
+		"ctaLabel": "Запитати про бронювання",
+		"ctaHref": "/socials",
 		"body": [
-			"Our main conference hall is equipped with modern audiovisual technology to support professional events. Whether you need a full-day conference, a half-day training, or a presentation session, we have the facilities and expertise to make your event successful.",
-			"The space is flexible and can be arranged to suit your needs: theater-style seating, classroom setup, or boardroom configuration. Our team handles setup, catering, breaks, and technical support so you can focus on content and delivery.",
-			"Complementary services include high-speed Wi-Fi, break catering, lunch options, and a comfortable rest area for attendees between sessions."
+			"Конференц-зал Камелота розраховано на весільні святкування до 90 гостей з повною кухнею, персональним обслуговуванням та аудіо-візуальним обладнанням.",
+			"Команда готеля допоможе з плануванням меню, оформленням залу та координацією часу. Можна замовити спеціальні пакети номерів для гостей, які приїжджають здалеку.",
+			"Паркування вільне, Wi-Fi цілодобово, та доступ до SPA для гостей на день перед святкуванням."
 		],
 		"highlights": [
-			"90-seat capacity with modern layout options",
-			"Multimedia projector, screen, microphones, and professional acoustics",
-			"Flip charts, stationery, and Wi-Fi included",
-			"Coffee breaks and meal catering available"
+			"Конференц-зал на 90 гостей",
+			"Повна кухня та персональна обслуга",
+			"Спеціальні пакети номерів для гостей",
+			"Вільне паркування"
 		]
 	},
 	{
-		"slug": "wedding-banquet",
-		"title": "Weddings and banquets",
-		"summary": "Celebrate your special day in our restaurant with full catering, decoration support, and attentive service. Perfect for intimate gatherings or larger celebrations.",
-		"dateLabel": "Available year-round",
-		"timeLabel": "Flexible timing",
-		"location": "Restaurant and banquet hall",
-		"format": "Wedding ceremony, reception, and dinner",
-		"capacity": "Up to 90 guests in main hall, smaller groups in side areas",
-		"ctaLabel": "Discuss your celebration",
-		"ctaHref": "/contacts",
+		"slug": "corporate-event",
+		"title": "Корпоративна подія та конференція",
+		"summary": "Залі для конференцій, тренінгів та корпоративних обідів з проектором, мікрофонами та Wi-Fi",
+		"dateLabel": "Залежно від дати",
+		"timeLabel": "9:00+",
+		"location": "Конференц-зал або зала засідань",
+		"format": "Корпоративна подія",
+		"capacity": "До 90 гостей (конференц) або 20 (засідання)",
+		"ctaLabel": "Запитати про бронювання",
+		"ctaHref": "/socials",
 		"body": [
-			"Your wedding day is special—we understand that and treat every detail with care. From an intimate dinner for 20 to a grand celebration for 90, our team creates the right atmosphere and handles every logistical detail.",
-			"We offer flexible catering menus, help with seating arrangements, timing, and decoration ideas. Our restaurant is designed to feel elegant and welcoming, and our service team ensures every guest is comfortable and well cared for.",
-			"Whether it's a traditional banquet, a casual reception, or a multi-course dinner, we work with you to bring your vision to life."
+			"Конференц-зал Камелот оснащений проектором, екраном, мікрофонами, фліп-чартом та Wi-Fi для успішної конференції або тренінгу.",
+			"Зала засідань доступна для менших груп до 20 осіб для деловых переговорів та презентацій.",
+			"Буфет з кавою, сніданком та обідом доступний протягом дня. Команда готеля забезпечить плавну роботу вашої події від початку до кінця.",
+			"Гості можуть забронювати номери готелю для вечірнього відпочинку та доступу до SPA."
 		],
 		"highlights": [
-			"Flexible catering menus with Ukrainian and European options",
-			"Professional setup and decoration support",
-			"Comfortable seating for groups of 20 to 90",
-			"Full service team for seamless event flow"
+			"Повне AV обладнання",
+			"Буфет та кава цілий день",
+			"Паркування для учасників",
+			"Wi-Fi і розетки для всіх"
 		]
 	},
 	{
-		"slug": "corporate-celebration",
-		"title": "Corporate and private events",
-		"summary": "Host team celebrations, holiday parties, private dinners, and special occasions. Our team ensures professional service and a memorable experience for your guests.",
-		"dateLabel": "Available year-round",
-		"timeLabel": "Flexible scheduling",
-		"location": "Restaurant, private dining areas, or conference hall",
-		"format": "Corporate party, private celebration, special gathering",
-		"capacity": "From intimate dinners to events for 90+ guests",
-		"ctaLabel": "Plan your event",
-		"ctaHref": "/contacts",
+		"slug": "birthday-party",
+		"title": "День народження та сімейне святкування",
+		"summary": "Закрита область або банкетна зала для днів народження та сімейних святкувань",
+		"dateLabel": "Залежно від дати",
+		"timeLabel": "18:00+",
+		"location": "Конференц-зал або альтанка",
+		"format": "День народження",
+		"capacity": "До 90 гостей (зала) або 35 (альтанка)",
+		"ctaLabel": "Запитати про бронювання",
+		"ctaHref": "/socials",
 		"body": [
-			"Whether it's a company holiday party, a team-building dinner, a birthday celebration, or an anniversary gathering, Kamelot provides the right setting and professional support.",
-			"Our team can customize catering, seating, timing, and ambiance to match the tone of your event. We handle setup, service, and cleanup so you and your guests can focus on celebrating.",
-			"We've hosted corporate events ranging from small department dinners to large company celebrations. Let us know what matters most—atmosphere, menu, timing, or entertainment—and we'll make it happen."
+			"Святкуйте день народження у затишній обстановці Камелота з спеціальним меню, декоруванням та персональним обслуговуванням.",
+			"Наша команда допоможе з плануванням свята, розташуванням столів та музиці. Літні альтанки також доступні для сімейних святкувань на природі.",
+			"Можна замовити спеціальний торт, напої та подарунки для іменинника. Паркування вільне, а 24-годинна рецепція готова допомогти у будь-якому питанні."
 		],
 		"highlights": [
-			"Customizable catering and menu options",
-			"Flexible space setup for different group sizes",
-			"Professional service and event coordination",
-			"Suitable for birthdays, anniversaries, team events, and more"
+			"Спеціальне меню на день народження",
+			"Декоративні послуги",
+			"Альтанки для літніх святкувань",
+			"Персональна обслуга і турбота"
 		]
 	},
 	{
-		"slug": "summer-gazebo",
-		"title": "Summer gazebos and outdoor events",
-		"summary": "Use our summer gazebos for intimate outdoor gatherings, casual dining, or small celebrations. Perfect for warm-season events with a relaxed atmosphere.",
-		"dateLabel": "Seasonal availability (May–September)",
-		"timeLabel": "Daytime and evening available",
-		"location": "Summer gazebos on the property",
-		"format": "Casual gathering, picnic, small celebration",
-		"capacity": "Up to 35 guests",
-		"ctaLabel": "Reserve a gazebo",
-		"ctaHref": "/contacts",
+		"slug": "business-lunch",
+		"title": "Діловий обід",
+		"summary": "Спеціальні бізнес-обіди та зустрічі з сучасною європейською кухнею",
+		"dateLabel": "Кожен робочий день",
+		"timeLabel": "12:00 – 15:00",
+		"location": "Ресторан",
+		"format": "Діловий обід",
+		"capacity": "До 2-4 осіб за столиком",
+		"ctaLabel": "Забронювати столик",
+		"ctaHref": "/socials",
 		"body": [
-			"Enjoy the outdoors in a comfortable, shaded setting. Our summer gazebos offer a relaxed environment for casual gatherings, outdoor picnics, or small celebrations during the warm season.",
-			"Each gazebo is furnished with seating and tables, and we can provide catering, drinks, and additional setup support. The relaxed outdoor setting is perfect for family gatherings, friend reunions, or company team events.",
-			"Available May through September, weather permitting. Contact our team for availability, pricing, and catering options."
+			"Камелот пропонує спеціальні меню для ділових обідів з швидким обслуговуванням та приватністю для важливих розмов.",
+			"Ресторан знаходиться на цокольному поверсі готелю, тому колеги можуть прибути прямо з номерів. Wi-Fi та розетки доступні на всіх столиках.",
+			"Кухня спеціалізується на европейській та українській кухні з гарячими закусками, супами, основними стравами та десертами."
 		],
 		"highlights": [
-			"Shaded outdoor space for up to 35 guests",
-			"Furnished with comfortable seating and tables",
-			"Catering and beverage service available",
-			"Flexible for casual or semi-formal events"
+			"Швидка обслуга для обідів",
+			"Спеціальні бізнес-меню",
+			"Приватні столики",
+			"Wi-Fi та розетки"
+		]
+	},
+	{
+		"slug": "summer-gazebo-family",
+		"title": "Літня альтанка для сімейного відпочинку",
+		"summary": "Літні альтанки на природі для сімейних святкувань, пікніків та групових заходів",
+		"dateLabel": "Травень – вересень",
+		"timeLabel": "10:00+",
+		"location": "Літні альтанки",
+		"format": "Літнє святкування",
+		"capacity": "До 35 осіб за альтанкою",
+		"ctaLabel": "Запитати про бронювання",
+		"ctaHref": "/socials",
+		"body": [
+			"Камелот має кілька літніх альтанок на природі, ідеальних для сімейних святкувань та груповий пікніків у теплі місяці.",
+			"Кожна альтанка обладнана столами, лавками та дахом від дощу. Барбекю та гриль доступні за замовленням, а кухня готує гарячі страви до альтанок.",
+			"Вільне паркування, туалети та вода доступні. Сім'ї можуть забронювати номери готелю для вечірнього перебування та доступу до SPA."
+		],
+		"highlights": [
+			"Альтанки на 35 осіб",
+			"Барбекю та гриль",
+			"Літній відпочинок на природі",
+			"Вільне паркування та інфраструктура"
 		]
 	}
 ]

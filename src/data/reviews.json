@@ -1,12 +1,32 @@
 [
 	{
-		"slug": "guest-experience-summary",
-		"author": "Guests of Kamelot",
-		"title": "A place for comfort and convenience",
-		"body": "Guests appreciate the convenient location, comfortable parking, welcoming reception, quality breakfast, and attentive service. Many return for the combination of comfortable rooms, dining options, and relaxation facilities in one location.",
+		"slug": "thoughtful-service-and-relax",
+		"author": "Олена К.",
+		"title": "Дружна обслуга та спокійна атмосфера",
+		"body": "Команда зробила вечір легким від першого вітання до останньої страви. Меню було зрозумілим, страви приходили в комфортному ритмі, а кожне запитання отримувало турботливу відповідь. Відчувалося тепло, організованість та бажання повернутися.",
 		"rating": 5,
-		"date": "2026",
-		"sourceLabel": "Guest feedback",
+		"date": "Березень 2026",
+		"sourceLabel": "Відгук гостя",
+		"sourceUrl": ""
+	},
+	{
+		"slug": "wedding-successfully-organized",
+		"author": "Марія та Сергій",
+		"title": "Весілля було чудовим",
+		"body": "Весілля у залі Камелота було вражаючим. Від меню до розташування столів, команда все спланувала чудово. Гості почувалися себе комфортно, їжа була смачною, обслуга - уважною.",
+		"rating": 5,
+		"date": "Квітень 2026",
+		"sourceLabel": "Відгук гостя",
+		"sourceUrl": ""
+	},
+	{
+		"slug": "comfortable-rooms-and-spa",
+		"author": "Анатолій В.",
+		"title": "Комфортні номери та чудова SPA",
+		"body": "Номер був чистий, ліжко зручне, вид на місто. SPA зона розслабляла, сауна та басейни були чудові. Сніданок у ресторані задовільний. Обов'язково повернемось.",
+		"rating": 5,
+		"date": "Травень 2026",
+		"sourceLabel": "Відгук гостя",
 		"sourceUrl": ""
 	}
 ]

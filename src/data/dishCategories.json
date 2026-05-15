@@ -1,25 +1,55 @@
 [
 	{
-		"name": "Breakfast",
-		"description": "Start your day with our selection of breakfast dishes and hot drinks",
+		"name": "Сніданки та закуски",
+		"description": "Вранішні страви та легкі закуски для початку дня",
 		"parent": "",
-		"slug": "breakfast"
+		"slug": "breakfasts"
 	},
 	{
-		"name": "Grill",
-		"description": "Grilled specialties and meat dishes prepared fresh to order",
+		"name": "Закуски",
+		"description": "Канапе, брускетти та подібні закуски",
+		"parent": "",
+		"slug": "appetizers"
+	},
+	{
+		"name": "Салати",
+		"description": "Свіжі та сніданкові салати",
+		"parent": "",
+		"slug": "salads"
+	},
+	{
+		"name": "Супи",
+		"description": "Традиційні українські та європейські супи",
+		"parent": "",
+		"slug": "soups"
+	},
+	{
+		"name": "Українські страви",
+		"description": "Традиційні страви української кухні",
+		"parent": "",
+		"slug": "ukrainian"
+	},
+	{
+		"name": "Європейські страви",
+		"description": "Макарони та інші європейські страви",
+		"parent": "",
+		"slug": "european"
+	},
+	{
+		"name": "Гриль і тандир",
+		"description": "М'ясні та овочеві страви з гриля",
 		"parent": "",
 		"slug": "grill"
 	},
 	{
-		"name": "Desserts",
-		"description": "Sweet treats and desserts to finish your meal",
+		"name": "Десерти",
+		"description": "Солодкі страви та десерти",
 		"parent": "",
 		"slug": "desserts"
 	},
 	{
-		"name": "Drinks",
-		"description": "Selection of beverages and drinks",
+		"name": "Напої",
+		"description": "Вино, пиво, крепкі напої та напої",
 		"parent": "",
 		"slug": "drinks"
 	}

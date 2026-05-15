@@ -1,103 +1,127 @@
 {
 	"eyebrow": "Wellness",
-	"title": "SPA and relaxation zone",
-	"description": "A calm wellness area open 24/7 for rest, warmth, recovery, and relaxation with family or friends.",
+	"title": "SPA та сауна",
+	"description": "Цілодобова SPA зона для спокійного відпочинку, розслаблення та відновлення в сім'ї або з друзями.",
 	"tags": [
-		"Finnish steam room",
-		"Sauna",
-		"Pool zone"
+		"Сауна",
+		"Басейни",
+		"Гідромасаж"
 	],
 	"services": [
 		{
-			"slug": "finnish-steam-room",
-			"title": "Finnish steam room",
-			"subtitle": "Traditional steam relaxation",
-			"description": "A Finnish steam room with gentle heat and high humidity. It helps guests slow down, relax the body, and enjoy a traditional wellness ritual. Open 24/7.",
+			"slug": "sauna-with-pools",
+			"title": "Сауна з басейнами",
+			"subtitle": "Класична сауна з контрастними басейнами",
+			"description": "Сауна Камелота оснащена басейном 3x5м та розслабляючого простору. Гарячі та холодні басейни для контрасту та відновлення мускулатури.",
 			"features": [
-				"Warm steam environment",
-				"High humidity for skin relaxation",
-				"Rest area adjacent",
-				"Cooling water available"
+				"Сауна з високою температурою",
+				"Басейн 3x5м для охолодження",
+				"Басейн 3.5x7м для розслаблення та 2x2м для дітей",
+				"Гідромасаж та масаж шиї",
+				"Кімната релаксації",
+				"Постійна температура",
+				"Прокат рушників та халатів"
 			],
 			"schedule": [
 				{
-					"days": "Daily",
+					"days": "Пн – Чт",
 					"items": [
 						{
-							"label": "24/7 availability",
-							"price": "Available to guests and visitors"
+							"label": "До 17:00",
+							"price": "від 450 грн/година"
+						},
+						{
+							"label": "Після 17:00",
+							"price": "від 550 грн/година"
+						}
+					]
+				},
+				{
+					"days": "Пт – Нд та святки",
+					"items": [
+						{
+							"label": "Цілодобово",
+							"price": "від 600 грн/година"
 						}
 					]
 				}
 			],
-			"note": "Booking and pricing available upon inquiry. Please contact our team for session details and group rates.",
-			"images": [
-				"assets/images/spa/steam-room-1.jpg",
-				"assets/images/spa/steam-room-2.jpg"
-			]
+			"note": "Ціни, вмісту та додаткові збори можуть змінюватися. Будь ласка, підтвердіть деталі перед бронюванням. Дітям до 7 років вхід вільний при супроводі дорослого.",
+			"images": []
 		},
 		{
-			"slug": "sauna-zone",
-			"title": "Sauna zone",
-			"subtitle": "Hot sauna and rest options",
-			"description": "A selection of sauna experiences: small and large saunas with different temperature zones. Perfect for deep warmth, quiet rest, and traditional sauna wellness.",
+			"slug": "pool-massage",
+			"title": "Басейн з гідромасажем",
+			"subtitle": "Спеціалізований басейн для розслаблення та масажу",
+			"description": "Спеціалізований басейн з функціями гідромасажу та контрасною ванною для спокійного зцілення та розслаблення мускулатури.",
 			"features": [
-				"Small sauna for intimate groups",
-				"Large sauna for bigger groups",
-				"Traditional dry heat",
-				"Cold water plunge pool",
-				"Rest rooms between sessions"
+				"Басейн з гідромасажем",
+				"Система контр-обтікання для плавання",
+				"Масаж шиї та спини",
+				"Теплі стави та гарячі басейни",
+				"Цілодобовий доступ",
+				"Контрастна ванна",
+				"Прокат аксесуарів та рушників"
 			],
 			"schedule": [
 				{
-					"days": "Daily",
+					"days": "Пн – Чт",
 					"items": [
 						{
-							"label": "24/7 availability",
-							"price": "Available to guests and visitors"
+							"label": "До 17:00",
+							"price": "від 350 грн/година"
+						},
+						{
+							"label": "Після 17:00",
+							"price": "від 450 грн/година"
+						}
+					]
+				},
+				{
+					"days": "Пт – Нд та святки",
+					"items": [
+						{
+							"label": "Цілодобово",
+							"price": "від 500 грн/година"
 						}
 					]
 				}
 			],
-			"note": "Booking and pricing available upon inquiry. Sessions can be arranged for groups or individuals.",
-			"images": [
-				"assets/images/spa/sauna-1.jpg",
-				"assets/images/spa/sauna-2.jpg"
-			]
+			"note": "Цілодобовий доступ для гостей готелю. Дітям до 7 років в суспільному басейні розрізнюється 50% знижка.",
+			"images": []
 		},
 		{
-			"slug": "pool-and-relaxation",
-			"title": "Pool and hydro zone",
-			"subtitle": "Swimming, massage, and contrast therapy",
-			"description": "A multi-feature water zone including a pool with counter-current, neck massage jets, and a contrast-water pool for thermal therapy. Complete wellness experience in one space.",
+			"slug": "relaxation-room",
+			"title": "Кімната релаксації",
+			"subtitle": "Спокійна зона для відновлення та спокійного відпочинку",
+			"description": "Спеціальна кімната релаксації з м'якими ліжками, приглушеним світлом та спокійною музикою для глибокого спокійного відпочинку після сауни та басейну.",
 			"features": [
-				"Main pool with counter-current system",
-				"Neck massage jets for muscle relief",
-				"Contrast-water pool for thermal therapy",
-				"Rest room with loungers",
-				"Satellite TV and Wi-Fi"
+				"М'які ліжка для відпочинку",
+				"Темна атмосфера для сну",
+				"Спокійна фонова музика",
+				"Запахи ароматичних олій",
+				"Теплі тканини",
+				"Прохолодна вода",
+				"Персональний простір",
+				"Цілодобовий доступ"
 			],
 			"schedule": [
 				{
-					"days": "Daily",
+					"days": "Пн – Нд",
 					"items": [
 						{
-							"label": "24/7 availability",
-							"price": "Available to guests and visitors"
+							"label": "Цілодобово",
+							"price": "Включено в пакет SPA"
 						}
 					]
 				}
 			],
-			"note": "Perfect for guests seeking therapeutic relaxation. Pricing and session information available upon contact.",
-			"images": [
-				"assets/images/spa/pool-1.jpg",
-				"assets/images/spa/pool-2.jpg",
-				"assets/images/spa/pool-3.jpg"
-			]
+			"note": "Кімната релаксації доступна всім гостям SPA без додаткової плати. Маски для очей та беруші доступні на рецепції.",
+			"images": []
 		}
 	],
 	"booking": {
-		"title": "Booking and details",
-		"text": "The SPA zone is open 24/7 for hotel guests and visitors. For current availability, pricing, group rates, and special package details, please contact our team via phone or email. We can arrange private sessions, group bookings, and special wellness packages on request."
+		"title": "Бронювання та деталі",
+		"text": "Для актуальних цін, вільних часових слотів, вмісту та правил користування SPA, будь ласка, зв'яжіться з командою готелю перед вашою поїздкою або позвоніть +38 067 354 56 86."
 	}
 }

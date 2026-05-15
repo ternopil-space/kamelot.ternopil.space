@@ -2,19 +2,20 @@ import { DOCUMENT } from '@angular/common';
 import { ChangeDetectionStrategy, Component, effect, inject } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { Title } from '@angular/platform-browser';
-import { NavigationEnd, Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
-import { LanguageService, TranslateDirective, TranslateService } from '@wawjs/ngx-translate';
+import { NavigationEnd, Router, RouterOutlet } from '@angular/router';
+import { LanguageService, TranslateService } from '@wawjs/ngx-translate';
 import { filter } from 'rxjs';
 import { environment } from '../environments/environment';
 import { companyProfile } from './feature/company/company.data';
+import { FooterComponent } from './layouts/footer/footer.component';
 import { TopbarComponent } from './layouts/topbar/topbar.component';
 import { CanonicalService } from './services/canonical.service';
 import { ScrollService } from './services/scroll.service';
 
 @Component({
 	selector: 'app-root',
-	imports: [RouterLink, RouterLinkActive, RouterOutlet, TopbarComponent, TranslateDirective],
-	templateUrl: './app.component.html',
+	imports: [RouterOutlet, TopbarComponent, FooterComponent],
+	template: '<app-topbar /><div class="pb-24"><router-outlet /></div><app-footer />',
 	changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class App {
@@ -29,14 +30,6 @@ export class App {
 		this._router.events.pipe(filter((event) => event instanceof NavigationEnd)),
 		{ initialValue: null },
 	);
-
-	protected readonly navItems = [
-		{ label: 'Nav', icon: 'navigation', route: '/navigation', exact: true },
-		{ label: 'Rooms', icon: 'hotel', route: '/rooms', exact: true },
-		{ label: 'Menu', icon: 'restaurant_menu', route: '/menu', exact: true },
-		{ label: 'Spa', icon: 'spa', route: '/spa', exact: true },
-		{ label: 'Contacts', icon: 'contacts', route: '/contacts', exact: true },
-	];
 
 	constructor() {
 		this._canonicalService.initialize();
@@ -82,7 +75,7 @@ export class App {
 }
 
 const _pageTitleKeys: Record<string, string> = {
-	'/': 'Kamelot',
+	'/': 'Horeca',
 	'/menu': 'Menu',
 	'/about': 'About us',
 	'/spa': 'Spa',
@@ -90,9 +83,15 @@ const _pageTitleKeys: Record<string, string> = {
 	'/rooms': 'Rooms',
 	'/navigation': 'Navigation',
 	'/gallery': 'Gallery',
+	'/discounts': 'Discounts',
+	'/articles': 'Articles',
+	'/quests': 'Quests',
+	'/reviews': 'Reviews',
 	'/events': 'Events',
-	'/questions': 'FAQ',
-	'/contacts': 'Contacts',
+	'/products': 'Products',
+	'/jobs': 'Jobs',
+	'/team': 'Team',
+	'/socials': 'Socials',
 };
 
 function _normalizeTitlePath(url: string): string {

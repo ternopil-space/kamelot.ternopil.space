@@ -1,157 +1,159 @@
 [
 	{
-		"slug": "little-chef-treasure-hunt",
-		"title": "Little chef treasure hunt",
-		"audience": "Kids",
-		"ageRange": "6-10 years",
-		"summary": "A playful kids quest with simple food clues, color tasks, and a small reward at the end.",
-		"duration": "25-35 minutes",
-		"format": "Kids in-venue quest",
-		"price": "From 8 EUR per child",
-		"difficulty": "Easy",
-		"groupSize": "2-12 children",
-		"ctaLabel": "Ask about hosting",
-		"ctaHref": "/socials",
-		"body": [
-			"Little chef treasure hunt helps children explore the venue through safe and simple tasks connected to food, colors, shapes, and table details.",
-			"The quest works well during family lunches, birthdays, hotel stays, or quiet daytime hours when children need a small activity.",
-			"Each step should be short and easy to understand, with adults or staff guiding the process when needed."
-		],
-		"steps": [
-			"Find three colors on the menu",
-			"Spot the hidden chef symbol",
-			"Guess the mystery ingredient",
-			"Complete the table card task",
-			"Receive a small sweet reward"
-		],
-		"highlights": [
-			"Designed for young children",
-			"Simple clues and safe movement",
-			"Good for birthdays and family visits"
-		]
-	},
-	{
-		"slug": "hotel-explorer-kids-mission",
-		"title": "Hotel explorer kids mission",
-		"audience": "Kids",
-		"ageRange": "7-12 years",
-		"summary": "A calm hotel quest where children discover guest areas, service clues, and travel-themed mini tasks.",
-		"duration": "30-45 minutes",
-		"format": "Hotel activity quest",
-		"price": "From 10 EUR per child",
-		"difficulty": "Easy",
-		"groupSize": "2-10 children",
-		"ctaLabel": "Ask about hosting",
-		"ctaHref": "/socials",
-		"body": [
-			"Hotel explorer kids mission turns a hotel stay into a small adventure without disturbing other guests.",
-			"Children follow a simple route through approved public areas, solve soft travel-themed clues, and learn how hotels welcome guests.",
-			"The quest is useful for family hotels, weekend stays, and birthday groups that need an activity before lunch or dinner."
-		],
-		"steps": [
-			"Find the welcome point",
-			"Match room icons with guest needs",
-			"Solve the luggage clue",
-			"Count travel symbols in the lobby",
-			"Get the explorer stamp"
-		],
-		"highlights": [
-			"Works for hotel public areas",
-			"Keeps children engaged during stays",
-			"Can end with a sticker or small prize"
-		]
-	},
-	{
-		"slug": "chef-market-trail",
-		"title": "Chef market trail",
-		"audience": "Adults",
+		"slug": "romantic-weekend-plan",
+		"title": "План: романтичний вихідний",
+		"audience": "Пари",
 		"ageRange": "18+",
-		"summary": "A light interactive quest that guides guests through seasonal ingredients, menu clues, and a final tasting reward.",
-		"duration": "45-60 minutes",
-		"format": "In-venue quest",
-		"price": "From 18 EUR per guest",
-		"difficulty": "Medium",
-		"groupSize": "4-24 guests",
-		"ctaLabel": "Ask about hosting",
+		"summary": "Напрямок для пари на романтичний вихідний у готелі з номером, ресторанним ужином та SPA.",
+		"duration": "2 дні, 1 ніч",
+		"format": "Пакет проживання",
+		"price": "від 1400 грн за ніч",
+		"difficulty": "Легко",
+		"groupSize": "2 особи",
+		"ctaLabel": "Забронювати",
 		"ctaHref": "/socials",
 		"body": [
-			"Chef market trail turns a restaurant visit into a compact shared activity. Guests move through a sequence of easy food-focused prompts that work before dinner, during a private booking, or as part of a hosted brand evening.",
-			"The experience keeps the tone social rather than competitive. Each step connects back to the menu, the venue, or seasonal ingredients, so the quest feels native to the business instead of bolted onto it.",
-			"The final stop can lead into a tasting, a small gift, or a booking conversation depending on the format selected for the group."
+			"Романтичний вихідний у Камелоті починається з комфортного номера, тихого обіду у ресторані та розслаблюючого часу у SPA.",
+			"Команда готеля порекомендує спеціальне меню, красивий столик з видом та можливість доступу до сауни та басейну.",
+			"День можна розпочати зі сніданку, провести час у ресторані або на прогулянці по Тернополю, потім повернутися до номера на вечір."
 		],
 		"steps": [
-			"Decode the seasonal ingredient clue",
-			"Match dishes with local products",
-			"Find the chef’s recommendation",
-			"Choose a tasting direction",
-			"Finish with a tasting-led reward moment"
+			"Забронюйте номер у Камелоті",
+			"Виберіть час обіду в ресторані",
+			"Заздалегідь помовите про SPA доступ",
+			"Насолоджуйтеся спокійною вечірю разом",
+			"Завтрак на наступний день перед виїздом"
 		],
 		"highlights": [
-			"Simple clue path designed for mixed guest groups",
-			"Flexible fit for private dinners and hosted evenings",
-			"Finishes with a tasting-led reward moment"
+			"Спеціальні номери для пар",
+			"Персональна обслуга в ресторані",
+			"Цілодобовий доступ до SPA"
 		]
 	},
 	{
-		"slug": "cocktail-code-evening",
-		"title": "Cocktail code evening",
-		"audience": "Adults",
+		"slug": "family-celebration-planner",
+		"title": "План: сімейне святкування",
+		"audience": "Сім'ї",
+		"ageRange": "Для всіх віків",
+		"summary": "Напрямок для сімейного святкування з залою, спеціальним меню та розвагами для дітей.",
+		"duration": "2-4 години",
+		"format": "Святкування у залі",
+		"price": "від 2000 грн",
+		"difficulty": "Середня",
+		"groupSize": "10-40 осіб",
+		"ctaLabel": "Запитати подробиці",
+		"ctaHref": "/socials",
+		"body": [
+			"Сімейне святкування у Камелоті можна організувати в конференц-залі або альтанці за теплої погоди.",
+			"Команда готелю допоможе вибрати меню, розташувати столи, організувати музику та розваги для дітей.",
+			"День можна розпочати з сніданку, провести час у залі святкування, потім гості можуть залишитися на ночівку у готелі."
+		],
+		"steps": [
+			"Виберіть дату та залю",
+			"Визначте кількість гостей",
+			"Проговоріть меню з командою",
+			"Добавте розваги для дітей",
+			"Святкуйте та насолоджуйтеся часом разом"
+		],
+		"highlights": [
+			"Спеціальні залі для сімей",
+			"Гнучкі меню з опціями для дітей",
+			"Розваги та музика включені"
+		]
+	},
+	{
+		"slug": "spa-mini-vacation",
+		"title": "План: SPA міні-відпустка",
+		"audience": "Дорослі",
 		"ageRange": "18+",
-		"summary": "An adult bar quest with flavor clues, aroma notes, and a final signature drink choice.",
-		"duration": "40-60 minutes",
-		"format": "Bar quest",
-		"price": "From 22 EUR per guest",
-		"difficulty": "Medium",
-		"groupSize": "4-16 guests",
-		"ctaLabel": "Ask about hosting",
-		"ctaHref": "/socials",
+		"summary": "Напрямок для дня або вихідного в SPA зоні з сауною, басейнами та релаксацією.",
+		"duration": "3-4 години або 1 ніч",
+		"format": "SPA пакет",
+		"price": "від 450 грн/година",
+		"difficulty": "Легко",
+		"groupSize": "2-12 осіб",
+		"ctaLabel": "Забронювати SPA",
+		"ctaHref": "/spa",
 		"body": [
-			"Cocktail code evening is designed for adult guests who want an easy social activity around the bar without turning the night into a formal workshop.",
-			"Guests solve flavor clues, compare aroma notes, and learn small details about signature drinks, mocktails, or house infusions.",
-			"The format can stay alcohol-free if needed, but it works best as an evening add-on for groups, private dinners, or hotel guests."
+			"SPA міні-відпустка - це простий спосіб відійти від щоденного стресу. Бронюйте час у сауні з доступом до всіх басейнів та релаксаційної кімнати.",
+			"Графік: приїзд, переодягання, час у сауні, басейні та релаксації, потім перекуса у ресторані.",
+			"Можна розширити на ніч у готелі, щоб насолоджуватися SPA декілька разів та відпочивати у номері."
 		],
 		"steps": [
-			"Choose a flavor profile",
-			"Guess the aroma clue",
-			"Match garnish with drink style",
-			"Decode the bar card",
-			"Pick a signature drink or mocktail"
+			"Виберіть час бронювання SPA",
+			"Приїзд та реєстрація",
+			"Час у сауні та басейнах",
+			"Релаксація у спокійній кімнаті",
+			"Легкий перекус або обід у ресторані"
 		],
 		"highlights": [
-			"Good for evening groups",
-			"Can support alcoholic or alcohol-free format",
-			"Connects naturally with bar sales"
+			"Приватна сауна з басейнами",
+			"Гідромасаж та релаксація",
+			"Можна розширити з ночівкою"
 		]
 	},
 	{
-		"slug": "family-menu-mystery",
-		"title": "Family menu mystery",
-		"audience": "Families",
-		"ageRange": "8+ with adults",
-		"summary": "A shared family quest where kids and adults solve menu clues together before a meal or celebration.",
-		"duration": "35-50 minutes",
-		"format": "Family table quest",
-		"price": "From 12 EUR per guest",
-		"difficulty": "Easy / Medium",
-		"groupSize": "3-20 guests",
-		"ctaLabel": "Ask about hosting",
+		"slug": "business-conference-planner",
+		"title": "План: ділова конференція",
+		"audience": "Бізнес",
+		"ageRange": "18+",
+		"summary": "Напрямок для організації конференції, тренінгу або ділової зустрічі з залою, обладнанням та харчуванням.",
+		"duration": "1-2 дні",
+		"format": "Корпоративний захід",
+		"price": "від 500 грн/година",
+		"difficulty": "Середня",
+		"groupSize": "15-90 осіб",
+		"ctaLabel": "Запитати розцінки",
 		"ctaHref": "/socials",
 		"body": [
-			"Family menu mystery is made for groups where children and adults want to play together without leaving the table for too long.",
-			"The tasks combine easy kid-friendly clues with small food, service, and venue questions that adults can enjoy too.",
-			"It works well before dinner, during birthdays, or as a light entertainment option for family hotel guests."
+			"Конференція у Камелоті включає конференц-залю, проектор, мікрофони, Wi-Fi та технічного супорту.",
+			"Буфет з кавою, сніданком, обідом та перекусами доступний протягом дня. Команда готелю стежить, щоб ваша конференція пройшла гладко.",
+			"Гості можуть забронювати номери готелю для вечірнього перебування та доступу до SPA для відновлення."
 		],
 		"steps": [
-			"Solve the menu riddle",
-			"Find the table clue",
-			"Match drink, dish, and dessert",
-			"Answer the family bonus question",
-			"Unlock the shared reward"
+			"Определите дату, кількість учасників та формат",
+			"Проговоріть обладнання та потреби IT",
+			"Виберіть меню та розклад харчування",
+			"Забронюйте номери для гостей",
+			"Проведіть успішну конференцію"
 		],
 		"highlights": [
-			"Good for families and mixed ages",
-			"Works at the table or around approved areas",
-			"Easy to connect with dessert or gift rewards"
+			"Повне AV обладнання",
+			"Буфет весь день",
+			"IT підтримка та технік",
+			"Номери для гостей"
+		]
+	},
+	{
+		"slug": "wedding-reception-guide",
+		"title": "План: весільна церемонія",
+		"audience": "Молодята",
+		"ageRange": "18+",
+		"summary": "Напрямок для організації весіллі у конференц-залі з банкетом, музикою та розміщенням гостей.",
+		"duration": "4-5 годин",
+		"format": "Весільний банкет",
+		"price": "від 500 грн/година",
+		"difficulty": "Висока",
+		"groupSize": "30-90 осіб",
+		"ctaLabel": "Запитати подробиці",
+		"ctaHref": "/socials",
+		"body": [
+			"Весілля у Камелоті – це професійна організація святкування для молодят та їхніх гостей на запам'ять.",
+			"Конференц-зала розраховна на 90 гостей, з повною кухнею, персональною обслугою, декоруванням та музикою.",
+			"Гості готелю отримають спеціальні ціни на номери. День перед святкуванням можна провести у SPA для розслаблення."
+		],
+		"steps": [
+			"Виберіть дату за рік раніше",
+			"Обговоріть меню з шефом Камелота",
+			"Організуйте розташування столів та музику",
+			"Запросіть гостей забронювати номери",
+			"Святкуйте незабутній день у Камелоті"
+		],
+		"highlights": [
+			"Професійна організація святкування",
+			"Персональна обслуга та моніторинг деталей",
+			"Спеціальні цени для гостей готелю",
+			"Доступ до SPA та всіх зручностей"
 		]
 	}
 ]

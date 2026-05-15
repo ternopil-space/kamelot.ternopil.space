@@ -1,62 +1,74 @@
 [
 	{
-		"question": "Where is Kamelot located?",
-		"answer": "Kamelot is located at вул. Об'їзна, 6к, Тернопіль. We are about 2 km from the city center, easily accessible by car or public transport. You can find detailed directions and a map on our contact page."
+		"question": "Де знаходиться Камелот?",
+		"answer": "Камелот розташований у Тернополі на вул. Об'їзна, 6к, Україна. Адресу, карту та контакти можна знайти на сторінці контактів."
 	},
 	{
-		"question": "What are the restaurant hours?",
-		"answer": "Our restaurant is open daily from 7:30 to 22:00. We serve breakfast, lunch, and dinner during these hours. Special hours may apply for private events or group bookings."
+		"question": "Які години роботи ресторану?",
+		"answer": "Ресторан Камелот працює щодня з 7:30 до 22:00. SPA зона працює цілодобово. Інші лінії послуг можуть змінювати час у святки."
 	},
 	{
-		"question": "How do I book a hotel room?",
-		"answer": "You can browse our room categories on the rooms page and contact us via phone, email, or through our website. Our reception team will help you choose the right room and complete the booking."
+		"question": "Як забронювати номер у готелі?",
+		"answer": "Можна забронювати телефоном +38 067 354 56 86, відправивши email office@hotel-kamelot.te.ua або через соціальні мережі. 24-годинна рецепція завжди готова допомогти."
 	},
 	{
-		"question": "What room categories are available?",
-		"answer": "We offer 6 room categories: Economy Mansard, Standard Twin, Standard Double, Standard with Bathroom, Half Suite, and Family Standard. Each category has different sizes, amenities, and price points to suit different guest needs."
+		"question": "Як зарезервувати столик у ресторані?",
+		"answer": "Столики можна зарезервувати телефоном +38 067 350 89 44, email admin@hotel-kamelot.te.ua або через веб-сайт. Резервування рекомендується для вечорів та вихідних."
 	},
 	{
-		"question": "Is breakfast included in hotel stays?",
-		"answer": "Breakfast availability depends on your room rate and booking option. Please check your reservation confirmation or contact our reception team to confirm if breakfast is included with your booking."
+		"question": "Можна скасувати або змінити резервування?",
+		"answer": "Так. Будь ласка, повідомте нас якомога раніше, щоб ми могли оновити ваше бронювання і звільнити столик або номер для інших гостей."
 	},
 	{
-		"question": "What SPA services are available?",
-		"answer": "Our SPA zone features a Finnish steam room, sauna options, and a pool with hydro-massage zones. All services are available 24/7 for hotel guests and visitors. Contact our team for pricing and booking details."
+		"question": "Чи приймаються картові платежі?",
+		"answer": "Карткові платежи зазвичай приймаються. Готівка також може бути доступна. Уточніть при бронюванні."
 	},
 	{
-		"question": "How do I book SPA time?",
-		"answer": "You can reserve SPA time in advance by contacting our hotel phone or emailing us. Walk-in sessions may be available depending on current occupancy. For group sessions or special packages, we recommend booking ahead."
+		"question": "Чи є паркування?",
+		"answer": "Так, паркування для гостів готелю, ресторану та SPA вільне і розташоване на території Камелота."
 	},
 	{
-		"question": "What conference hall capacities are available?",
-		"answer": "Our main conference hall accommodates up to 90 guests with modern AV equipment. We also have a smaller meeting room for up to 20 guests and summer gazebos for up to 35 guests. Contact us for pricing and availability."
+		"question": "Чи є вай-фай?",
+		"answer": "Так, вай-фай доступна безплатно для гостей готелю, ресторану та SPA. Запросіть пароль на рецепції."
 	},
 	{
-		"question": "Can you host a wedding or banquet?",
-		"answer": "Yes, we regularly host weddings, banquets, and celebrations. Our restaurant and event spaces can accommodate groups from 20 to 90+ guests. We provide catering, setup support, and a professional service team. Contact us to discuss your event details."
+		"question": "Як працює SPA та сауна?",
+		"answer": "SPA зона цілодобово доступна для гостей готелю та навідавачів. Сауна, басейни та гідромасаж доступні за годинним тарифом. Деталі та ціни дивіться на сторінці SPA."
 	},
 	{
-		"question": "What equipment is available for conferences?",
-		"answer": "Our conference hall includes a multimedia projector, screen, microphones, professional acoustics, flip chart, stationery, and high-speed Wi-Fi. Additional technical support can be arranged on request."
+		"question": "Чи можна організувати весілля чи приватну подію?",
+		"answer": "Так, Камелот пропонує повну організацію весіль, банкетів, днів народження, корпоративних подій та конференцій. Конференц-зал вмістить до 90 гостей, альтанки до 35. Контактуйте нас для подробиць."
 	},
 	{
-		"question": "Is parking available?",
-		"answer": "Yes, we offer guarded and video-monitored parking for all guests. Parking is free for hotel guests and available for restaurant/event visitors. The parking lot is secure and conveniently located near all building entrances."
+		"question": "Яка вартість оренди конференц-залу?",
+		"answer": "Оренда конференц-залу починається від 500 грн/час залежно від конфігурації та послуг. Зала засідань на 20 осіб від 350 грн/час. Отримайте розцінку у нас."
 	},
 	{
-		"question": "Do you allow pets?",
-		"answer": "Pet policy details depend on the specific room, area, and circumstances. Please contact us before your visit to confirm whether pets are permitted for your booking."
+		"question": "Чи є опції для банкетів та груп?",
+		"answer": "Так, ми пропонуємо спеціальні банкетні меню для групових замовлень. Команда готеля допоможе з плануванням, меню та обслугою для вашої групи."
 	},
 	{
-		"question": "Is Wi-Fi available?",
-		"answer": "Yes, complimentary high-speed Wi-Fi is available throughout the property for hotel guests, restaurant visitors, and event attendees. Ask our team for the connection details during your visit."
+		"question": "Чи можна адаптувати страви для алергій?",
+		"answer": "Повідомте нашу команду про алергії перед замовленням. Ми пояснимо інгредієнти та можливості адаптації страв."
 	},
 	{
-		"question": "What are check-in and check-out times?",
-		"answer": "Standard check-in is typically after 14:00 (2:00 PM) and check-out is before 11:00 AM. Early check-in or late check-out may be available depending on room occupancy. Contact our reception team to arrange special timing."
+		"question": "Чи є дитяче меню?",
+		"answer": "Деякі страви придатні для дітей або можуть бути подані в менших порціях. Запросіть у нашої команди рекомендації для дітей."
 	},
 	{
-		"question": "How can I contact Kamelot?",
-		"answer": "You can reach us via phone, email, or visit our contact page for additional options. Hotel/SPA: +38 067 354 56 86 or +38 0352 51 47 47. Restaurant/Conference: +38 067 350 89 44 or +38 067 200 48 04. Email: office@hotel-kamelot.te.ua or admin@hotel-kamelot.te.ua."
+		"question": "Чи приймають домашних тварин?",
+		"answer": "Політика щодо домашних тварин залежить від місця та сезону. Зв'яжіться з нами перед приїздом з домашним улюбленцем."
+	},
+	{
+		"question": "Яких послуг рецепція готелю надає?",
+		"answer": "24-годинна рецепція готова допомогти з бронюванням, інформацією про місто, організацією послуг, розповідями про ресторан та SPA та іншим."
+	},
+	{
+		"question": "Чи є доставка їжі?",
+		"answer": "Доставка їжі залежить від області, розміру замовлення та поточного навантаження. Контактуйте нас, щоб дізнатися про доступні варіанти доставки."
+	},
+	{
+		"question": "Чи можна замовити подарункові сертифікати?",
+		"answer": "Так, подарункові сертифікати ресторану Камелот доступні у будь-якій сумі. Відмінний подарунок для гастрономічних шанувальників."
 	}
 ]
