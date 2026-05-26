@@ -16,10 +16,10 @@ export const environment: {
 	languages: AppLanguage[];
 } = {
 	apiUrl: 'https://it.webart.work',
-	companyId: 'kamelot-ternopil',
+	companyId: 'demo',
 	appVersion: '1.0.0',
 	production: true,
-	defaultLanguage: 'ua',
+	defaultLanguage: 'en',
 	languages: [
 		{
 			code: 'en',

@@ -13,6 +13,9 @@ export class NavigationComponent {
 		{ label: 'About us', icon: 'info', route: '/about' },
 		{ label: 'Products', icon: 'shopping_bag', route: '/products' },
 
+		{ label: "Today's menu", icon: 'today', route: '/daily' },
+		{ label: 'Seasonal specials', icon: 'local_florist', route: '/seasonal' },
+
 		{ label: 'FAQ', icon: 'help', route: '/questions' },
 		{ label: 'Rules', icon: 'gavel', route: '/rules' },
 
@@ -30,5 +33,8 @@ export class NavigationComponent {
 
 		{ label: 'Spa', icon: 'spa', route: '/spa' },
 		{ label: 'Loyalty', icon: 'workspace_premium', route: '/loyalty' },
+
+		{ label: 'Takeaway', icon: 'takeout_dining', route: '/takeaway' },
+		{ label: 'Catering', icon: 'room_service', route: '/catering' },
 	];
 }

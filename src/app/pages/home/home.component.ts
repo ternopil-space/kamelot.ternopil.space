@@ -2,16 +2,16 @@ import { NgOptimizedImage } from '@angular/common';
 import { ChangeDetectionStrategy, Component, computed, effect, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { TranslateDirective } from '@wawjs/ngx-translate';
-import { ArticleService } from '../../feature/article/article.service';
+import { ArticleService } from '@wawjs/ngx-horeca';
 import { companyProfile } from '../../feature/company/company.data';
-import { DiscountService } from '../../feature/discount/discount.service';
-import { EventService } from '../../feature/event/event.service';
-import { JobService } from '../../feature/job/job.service';
-import { ProductService } from '../../feature/product/product.service';
-import { ProfileService } from '../../feature/profile/profile.service';
-import { QuestService } from '../../feature/quest/quest.service';
-import { ReviewService } from '../../feature/review/review.service';
-import { RoomService } from '../../feature/room/room.service';
+import { DiscountService } from '@wawjs/ngx-horeca';
+import { EventService } from '@wawjs/ngx-horeca';
+import { JobService } from '@wawjs/ngx-horeca';
+import { ProductService } from '@wawjs/ngx-horeca';
+import { ProfileService } from '@wawjs/ngx-horeca';
+import { QuestService } from '@wawjs/ngx-horeca';
+import { ReviewService } from '@wawjs/ngx-horeca';
+import { RoomService } from '@wawjs/ngx-horeca';
 
 type FeaturePreview = {
 	eyebrow: string;
@@ -44,9 +44,9 @@ export class HomeComponent {
 
 	protected readonly company = companyProfile;
 	protected readonly horecaHighlights = [
-		'Restaurants, cafes, hotels, bars, and catering teams can present the essentials in one place.',
-		'Guests can move from discovery to action through menu browsing, venue context, social proof, and contact options.',
-		'Static, SEO-friendly pages keep core business information easy to scan on desktop and mobile.',
+		'Комфортні номери, від економічних мансард до люксів, з припаркуванням і 24-годинною рецепцією.',
+		'Ресторан для повсякденних меню, банкетів, весіль, корпоративних подій та ділових обідів.',
+		'SPA-зона з саунами, басейнами з контр-струменем, контрастним басейном і кімнатою для відпочинку, відкрита цілодобово.',
 	];
 	protected readonly featurePreviews = computed(() => {
 		const article = this._articleService.articles()[0];

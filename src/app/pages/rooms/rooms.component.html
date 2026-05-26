@@ -35,7 +35,7 @@
 						class="object-cover"
 						ngSrc="room/room-1.webp"
 						translate
-						[translate]="{ alt: 'Horeca demo hotel room' }"
+						[translate]="{ alt: 'Elegant hotel room with warm lighting' }"
 						fill
 						priority
 						sizes="(max-width: 1023px) 100vw, 60vw"
@@ -53,23 +53,23 @@
 					<h1
 						class="mt-3 text-[2rem] font-semibold leading-tight text-[var(--c-text-secondary)] sm:text-[2.4rem]"
 					>
-						<span [translate]="'Demo rooms page for HoReCa businesses'">{{
-							'Demo rooms page for HoReCa businesses'
+						<span [translate]="'Amazing rooms for a restful stay'">{{
+							'Amazing rooms for a restful stay'
 						}}</span>
 					</h1>
 					<p class="mt-4 text-sm leading-7 text-[var(--c-text-muted)]">
 						<span
-							[translate]="'This section can be adapted for a hotel, hotel and restaurant complex, guest house, apartment hotel, or countryside retreat.'"
+							[translate]="'Settle into calm rooms designed for comfort, easy arrivals, and relaxed mornings near the restaurant.'"
 							>{{
-								'This section can be adapted for a hotel, hotel and restaurant complex, guest house, apartment hotel, or countryside retreat.'
+								'Settle into calm rooms designed for comfort, easy arrivals, and relaxed mornings near the restaurant.'
 							}}</span
 						>
 					</p>
 					<p class="mt-3 text-sm leading-7 text-[var(--c-text-muted)]">
 						<span
-							[translate]="'Show room categories, key amenities, photos, prices, and a quick way for guests to book.'"
+							[translate]="'Choose a cozy room, check the essentials, and send a booking request in a few taps.'"
 							>{{
-								'Show room categories, key amenities, photos, prices, and a quick way for guests to book.'
+								'Choose a cozy room, check the essentials, and send a booking request in a few taps.'
 							}}</span
 						>
 					</p>
@@ -94,9 +94,9 @@
 						</h2>
 						<p class="mt-3 text-sm leading-7 text-[var(--c-text-muted)]">
 							<span
-								[translate]="'Add the services that matter for your property: breakfast, restaurant, parking, spa, conference hall, transfer, or pet-friendly stays.'"
+								[translate]="'Everything is arranged for an easy stay: breakfast, on-site dining, parking, quiet work space, transfer help, and attentive booking support.'"
 								>{{
-									'Add the services that matter for your property: breakfast, restaurant, parking, spa, conference hall, transfer, or pet-friendly stays.'
+									'Everything is arranged for an easy stay: breakfast, on-site dining, parking, quiet work space, transfer help, and attentive booking support.'
 								}}</span
 							>
 						</p>
@@ -183,9 +183,9 @@
 						</h2>
 						<p class="mt-3 text-sm leading-7 text-[var(--c-text-muted)]">
 							<span
-								[translate]="'Use this block for phone, messengers, or a booking form. The demo version includes safe test contacts.'"
+								[translate]="'Call us, message us, or send a quick booking request. We will confirm availability and help choose the best room for your stay.'"
 								>{{
-									'Use this block for phone, messengers, or a booking form. The demo version includes safe test contacts.'
+									'Call us, message us, or send a quick booking request. We will confirm availability and help choose the best room for your stay.'
 								}}</span
 							>
 						</p>
@@ -219,6 +219,8 @@
 						}
 					</div>
 				</div>
+
+				<app-room-booking-form [rooms]="rooms()" />
 			</div>
 
 			<div

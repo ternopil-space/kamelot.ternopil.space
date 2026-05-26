@@ -5,22 +5,22 @@
 		<div class="grid gap-6 p-4 sm:p-6 lg:grid-cols-[minmax(0,1fr)_minmax(18rem,0.82fr)] lg:items-center lg:p-8">
 			<div class="space-y-5">
 				<p class="text-[12px] font-semibold uppercase tracking-[0.18em] text-[var(--c-secondary)]">
-					<span [translate]="'HoReCa website overview'">{{ 'HoReCa website overview' }}</span>
+					<span [translate]="'Готельно-ресторанний комплекс'">{{ 'Готельно-ресторанний комплекс' }}</span>
 				</p>
 				<h1 class="max-w-[13ch] text-4xl font-semibold leading-tight text-[var(--c-text-secondary)] sm:text-5xl">
-					{{ company.name }}
+					{{ company.name }} — готель, ресторан і SPA
 				</h1>
 				<p class="max-w-2xl text-sm leading-7 text-[var(--c-text-primary)] sm:text-[15px]">
-					<span [translate]="'A practical hospitality landing page that brings together menus, venue pages, gallery content, guest feedback, events, products, jobs, and contact details.'">
-						{{ 'A practical hospitality landing page that brings together menus, venue pages, gallery content, guest feedback, events, products, jobs, and contact details.' }}
+					<span [translate]="'Комфортний комплекс у Тернополі з номерами, рестораном для банкетів і весіль, цілодобовою SPA-зоною, конференц-залами та альтанками. За 2 км до центру з припаркуванням і 24-годинною рецепцією.'">
+						{{ 'Комфортний комплекс у Тернополі з номерами, рестораном для банкетів і весіль, цілодобовою SPA-зоною, конференц-залами та альтанками. За 2 км до центру з припаркуванням і 24-годинною рецепцією.' }}
 					</span>
 				</p>
 				<div class="flex flex-wrap gap-3">
-					<a class="ui-btn ui-btn-primary" routerLink="/menu">
-						<span [translate]="'View menu'">{{ 'View menu' }}</span>
+					<a class="ui-btn ui-btn-primary" routerLink="/rooms">
+						<span [translate]="'Забронювати номер'">{{ 'Забронювати номер' }}</span>
 					</a>
-					<a class="ui-btn ui-btn-secondary" routerLink="/navigation">
-						<span [translate]="'Browse all pages'">{{ 'Browse all pages' }}</span>
+					<a class="ui-btn ui-btn-secondary" href="tel:+380673545686">
+						<span [translate]="'Позвонити готелю'">{{ 'Позвонити готелю' }}</span>
 					</a>
 				</div>
 			</div>
@@ -30,18 +30,18 @@
 					class="h-52 w-full rounded-[1.2rem] border border-[var(--c-border)] object-cover sm:h-60 lg:h-56"
 					ngSrc="/gallery/demo-1.webp"
 					translate
-					[translate]="{ alt: 'Hospitality venue preview' }"
+					[translate]="{ alt: 'Готель Каміліот в Тернополі' }"
 					width="900"
 					height="600"
 					priority
 				/>
 				<div class="rounded-[1.2rem] border border-[var(--c-border)] bg-[var(--c-bg-primary)] p-4">
 					<p class="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--c-text-muted)]">
-						<span [translate]="'Quick facts'">{{ 'Quick facts' }}</span>
+						<span [translate]="'Контакти'">{{ 'Контакти' }}</span>
 					</p>
 					<div class="mt-3 space-y-3 text-sm leading-6 text-[var(--c-text-primary)]">
 						<p>
-							<span class="font-semibold text-[var(--c-text-secondary)]" [translate]="'Phone'">{{ 'Phone' }}</span>
+							<span class="font-semibold text-[var(--c-text-secondary)]" [translate]="'Готель/SPA'">{{ 'Готель/SPA' }}</span>
 							<span class="ml-2">{{ company.phone }}</span>
 						</p>
 						<p>
@@ -49,7 +49,7 @@
 							<span class="ml-2 break-all">{{ company.email }}</span>
 						</p>
 						<p>
-							<span class="font-semibold text-[var(--c-text-secondary)]" [translate]="'Address'">{{ 'Address' }}</span>
+							<span class="font-semibold text-[var(--c-text-secondary)]" [translate]="'Адреса'">{{ 'Адреса' }}</span>
 							<span class="ml-2">{{ company.address }}</span>
 						</p>
 					</div>
@@ -62,16 +62,16 @@
 		<div class="flex flex-col gap-3 border-b border-[var(--c-border)] pb-5 sm:flex-row sm:items-end sm:justify-between">
 			<div>
 				<p class="text-[12px] font-semibold uppercase tracking-[0.18em] text-[var(--c-secondary)]">
-					<span [translate]="'Featured sections'">{{ 'Featured sections' }}</span>
+					<span [translate]="'Основні розділи'">{{ 'Основні розділи' }}</span>
 				</p>
 				<h2 class="mt-3 text-2xl font-semibold leading-tight text-[var(--c-text-secondary)]">
-					<span [translate]="'Open one document, or jump into the full collection'">
-						{{ 'Open one document, or jump into the full collection' }}
+					<span [translate]="'Номери, ресторан, SPA, конференції та детальна інформація'">
+						{{ 'Номери, ресторан, SPA, конференції та детальна інформація' }}
 					</span>
 				</h2>
 			</div>
 			<a class="ui-btn ui-btn-secondary self-start sm:self-auto" routerLink="/navigation">
-				<span [translate]="'Browse all pages'">{{ 'Browse all pages' }}</span>
+				<span [translate]="'Дивитися все'">{{ 'Дивитися все' }}</span>
 			</a>
 		</div>
 
@@ -124,11 +124,11 @@
 		<div class="grid gap-5 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1fr)] lg:items-start">
 			<div>
 				<p class="text-[12px] font-semibold uppercase tracking-[0.18em] text-[var(--c-secondary)]">
-					<span [translate]="'Built for HoReCa'">{{ 'Built for HoReCa' }}</span>
+					<span [translate]="'Про КАМЕЛОТ'">{{ 'Про КАМЕЛОТ' }}</span>
 				</p>
 				<h2 class="mt-3 text-2xl font-semibold leading-tight text-[var(--c-text-secondary)]">
-					<span [translate]="'Generic hospitality content, organized for real visitors'">
-						{{ 'Generic hospitality content, organized for real visitors' }}
+					<span [translate]="'Комплекс для комфортного відпочинку, подій та конференцій'">
+						{{ 'Комплекс для комфортного відпочинку, подій та конференцій' }}
 					</span>
 				</h2>
 			</div>

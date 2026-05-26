@@ -23,9 +23,9 @@ const staticRoutes = [
 	'/socials',
 ];
 
-const company = await readJson('src/data/company.json');
-const dishes = await readJson('src/data/dishes.json');
-const articles = await readJson('src/data/articles.json');
+const company = await readJson('src/data/company/company.json');
+const dishes = await readJson('src/data/dish/dishes.json');
+const articles = await readJson('src/data/article/articles.json');
 const siteUrl = trimTrailingSlash(company.siteUrl || 'https://example.com');
 const pageSeo = company.pageSeo ?? {};
 

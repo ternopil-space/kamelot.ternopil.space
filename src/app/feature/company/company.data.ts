@@ -1,4 +1,4 @@
-import companyData from '../../../data/company.json';
+import companyData from '../../../data/company/company.json';
 import {
 	CompanyProfile,
 	CompanyStructuredData,

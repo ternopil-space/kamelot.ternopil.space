@@ -31,9 +31,30 @@ export const routes: Routes = [
 		loadComponent: () => import('./pages/spa/spa.component').then((m) => m.SpaComponent),
 	},
 	{
+		path: 'book',
+		data: {
+			meta: buildRouteMeta('/book'),
+		},
+		loadComponent: () => import('./pages/book/book.component').then((m) => m.BookComponent),
+	},
+	{
 		path: 'favorites',
 		data: {
 			meta: buildRouteMeta('/favorites'),
+		},
+		loadComponent: () => import('./pages/menu/menu.component').then((m) => m.MenuComponent),
+	},
+	{
+		path: 'seasonal',
+		data: {
+			meta: buildRouteMeta('/seasonal'),
+		},
+		loadComponent: () => import('./pages/menu/menu.component').then((m) => m.MenuComponent),
+	},
+	{
+		path: 'daily',
+		data: {
+			meta: buildRouteMeta('/daily'),
 		},
 		loadComponent: () => import('./pages/menu/menu.component').then((m) => m.MenuComponent),
 	},
@@ -88,6 +109,22 @@ export const routes: Routes = [
 		},
 		loadComponent: () =>
 			import('./pages/loyalty/loyalty.component').then((m) => m.LoyaltyComponent),
+	},
+	{
+		path: 'takeaway',
+		data: {
+			meta: buildRouteMeta('/takeaway'),
+		},
+		loadComponent: () =>
+			import('./pages/takeaway/takeaway.component').then((m) => m.TakeawayComponent),
+	},
+	{
+		path: 'catering',
+		data: {
+			meta: buildRouteMeta('/catering'),
+		},
+		loadComponent: () =>
+			import('./pages/catering/catering.component').then((m) => m.CateringComponent),
 	},
 	{
 		path: 'articles',

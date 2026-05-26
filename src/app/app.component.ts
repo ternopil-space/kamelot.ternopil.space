@@ -80,6 +80,8 @@ const _pageTitleKeys: Record<string, string> = {
 	'/about': 'About us',
 	'/spa': 'Spa',
 	'/favorites': 'Favorites',
+	'/seasonal': 'Seasonal specials',
+	'/daily': "Today's menu",
 	'/rooms': 'Rooms',
 	'/navigation': 'Navigation',
 	'/gallery': 'Gallery',
@@ -92,6 +94,8 @@ const _pageTitleKeys: Record<string, string> = {
 	'/jobs': 'Jobs',
 	'/team': 'Team',
 	'/socials': 'Socials',
+	'/takeaway': 'Takeaway',
+	'/catering': 'Catering',
 };
 
 function _normalizeTitlePath(url: string): string {

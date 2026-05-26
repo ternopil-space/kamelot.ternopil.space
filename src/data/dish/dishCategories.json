@@ -1,0 +1,62 @@
+[
+	{
+		"name": "Їда",
+		"description": "Основна категорія меню КАМЕЛОТ",
+		"parent": "",
+		"slug": "food"
+	},
+	{
+		"name": "Напої",
+		"description": "Гарячі та холодні напої",
+		"parent": "",
+		"slug": "drinks"
+	},
+	{
+		"name": "Сніданки й закуски",
+		"description": "Смачні сніданки та легкі закуски для початку дня",
+		"parent": "food",
+		"slug": "snidanky-zakusky"
+	},
+	{
+		"name": "Гарячі страви",
+		"description": "Основні гарячі страви європейської та місцевої кухні",
+		"parent": "food",
+		"slug": "garychi-stravy"
+	},
+	{
+		"name": "Гриль",
+		"description": "Грильовані м'ясо, риба та овочі",
+		"parent": "food",
+		"slug": "gryl"
+	},
+	{
+		"name": "Десерти",
+		"description": "Солодкі десерти та випічка",
+		"parent": "food",
+		"slug": "deserty"
+	},
+	{
+		"name": "Кава й чай",
+		"description": "Гарячі напої: кава, чай, гарячий шоколад",
+		"parent": "drinks",
+		"slug": "kava-chay"
+	},
+	{
+		"name": "Холодні напої",
+		"description": "Свіжі сік, коктейлі та газовані напої",
+		"parent": "drinks",
+		"slug": "cholodni-napoi"
+	},
+	{
+		"name": "Алкогольні напої",
+		"description": "Пиво, вино та міцні напої",
+		"parent": "drinks",
+		"slug": "alkogolni-napoi"
+	},
+	{
+		"name": "Банкетне меню",
+		"description": "Спеціальні меню для весіль, торжеств та корпоративних подій",
+		"parent": "food",
+		"slug": "banketne-menu"
+	}
+]

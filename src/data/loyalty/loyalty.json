@@ -1,0 +1,106 @@
+{
+	"hero": {
+		"title": "Програма для постійних гостей",
+		"subtitle": "Більше візитів - більше переваг",
+		"description": "Простої програма для постійних гостей КАМЕЛОТ, які відвідують ресторан, бронюють номери, завтракають, користуються SPA-зоною, організують подій та святкувань."
+	},
+	"howItWorks": {
+		"title": "Як це працює",
+		"steps": [
+			{
+				"title": "Приєднайтеся до програми",
+				"description": "Запитайте команду КАМЕЛОТ про додання до програми постійних гостей або зв'яжіться через наші контакти."
+			},
+			{
+				"title": "Відвідуйте, бронюйте й замовляйте",
+				"description": "Користуйтеся рестораном, готелем, кафе, SPA-зоною, подіями та інших сервісами як зазвичай."
+			},
+			{
+				"title": "Отримуйте переваги",
+				"description": "Накопичуйте бали, отримуйте особисті пропозиції, бонуси до дня народження та спеціальні умови."
+			}
+		]
+	},
+	"benefits": {
+		"title": "Переваги гостей",
+		"items": [
+			"Бонус до дня народження",
+			"Безкоштовна кава або десерт",
+			"Спеціальні пропозиції для постійних гостей",
+			"Поліпшення номера, коли доступно",
+			"Знижка на SPA для повернулихся гостей",
+			"Ранній доступ до подій",
+			"Переваги для сімейних та групових візитів"
+		]
+	},
+	"earnRewards": {
+		"title": "Ways to earn rewards",
+		"items": [
+			"Restaurant visits",
+			"Hotel stays",
+			"Coffee orders",
+			"Spa bookings",
+			"Event reservations",
+			"Referring friends",
+			"Seasonal promotions"
+		]
+	},
+	"levels": {
+		"title": "Loyalty levels",
+		"items": [
+			{
+				"name": "Guest",
+				"description": "The starting level for new guests who want to receive simple offers and updates.",
+				"benefits": [
+					"Access to active offers",
+					"Birthday reminder bonus",
+					"Invitations to selected events"
+				]
+			},
+			{
+				"name": "Regular guest",
+				"description": "A level for returning guests who visit more often and use several services.",
+				"benefits": [
+					"Personal restaurant or cafe offers",
+					"Spa or room discount when available",
+					"Priority information about seasonal promotions"
+				]
+			},
+			{
+				"name": "VIP guest",
+				"description": "A special level for loyal guests, frequent visitors, and private event clients.",
+				"benefits": [
+					"Personal conditions for selected services",
+					"Early access to private events",
+					"Special attention for birthdays and family celebrations"
+				]
+			}
+		]
+	},
+	"specialDates": {
+		"title": "Birthday and special dates",
+		"description": "Guests can receive small gifts, discounts, or personal offers for birthdays, anniversaries, family celebrations, and other important dates.",
+		"items": [
+			"Birthday dessert or drink",
+			"Anniversary offer",
+			"Family celebration bonus",
+			"Special conditions for private events"
+		]
+	},
+	"terms": {
+		"title": "Simple terms",
+		"items": [
+			"Benefits may depend on availability",
+			"Offers cannot always be combined",
+			"Some rewards may require advance reservation",
+			"Room upgrades depend on free room availability",
+			"The team can explain current active offers before your visit"
+		]
+	},
+	"cta": {
+		"title": "Приєднайтесь до програми",
+		"description": "Запитайте команду КАМЕЛОТ про поточні переваги, активні пропозиції та найлегший спосіб приєднатися до програми.",
+		"label": "Запитати про програму",
+		"href": "/socials"
+	}
+}

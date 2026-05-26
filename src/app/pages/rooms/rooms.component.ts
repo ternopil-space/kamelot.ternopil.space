@@ -1,8 +1,9 @@
 import { NgOptimizedImage } from '@angular/common';
 import { ChangeDetectionStrategy, Component, computed, effect, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { RoomService } from '../../feature/room/room.service';
+import { RoomService } from '@wawjs/ngx-horeca';
 import { TranslateDirective } from '@wawjs/ngx-translate';
+import { RoomBookingFormComponent } from '../../components/room-booking-form/room-booking-form.component';
 
 type ContactLink = {
 	label: string;
@@ -11,7 +12,7 @@ type ContactLink = {
 };
 
 @Component({
-	imports: [NgOptimizedImage, RouterLink, TranslateDirective],
+	imports: [NgOptimizedImage, RoomBookingFormComponent, RouterLink, TranslateDirective],
 	templateUrl: './rooms.component.html',
 	styleUrl: './rooms.component.scss',
 	changeDetection: ChangeDetectionStrategy.OnPush,
@@ -44,13 +45,13 @@ export class RoomsComponent {
 		},
 		{
 			label: 'Chat on Viber',
-			href: 'https://example.com/horeca-demo/viber',
-			description: 'Demo chat for quick booking',
+			href: 'https://example.com/horeca/viber',
+			description: 'Quick booking chat',
 		},
 		{
 			label: 'Chat on Telegram',
-			href: 'https://example.com/horeca-demo/telegram',
-			description: '@horeca_demo',
+			href: 'https://example.com/horeca/telegram',
+			description: '@horeca_hotel',
 		},
 	];
 

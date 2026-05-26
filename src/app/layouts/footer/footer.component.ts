@@ -10,10 +10,10 @@ import { TranslateDirective } from '@wawjs/ngx-translate';
 })
 export class FooterComponent {
 	protected readonly navItems = [
-		{ label: 'Навігація', icon: 'navigation', route: '/navigation', exact: true },
-		{ label: 'Номери', icon: 'hotel', route: '/rooms', exact: true },
-		{ label: 'Ресторан', icon: 'restaurant_menu', route: '/menu', exact: true },
-		{ label: 'SPA', icon: 'spa', route: '/spa', exact: true },
-		{ label: 'Контакти', icon: 'share', route: '/socials', exact: true },
+		{ label: 'Nav', icon: 'navigation', route: '/navigation', exact: true },
+		{ label: 'Gallery', icon: 'photo_library', route: '/gallery', exact: true },
+		{ label: 'Socials', icon: 'share', route: '/socials', exact: true },
+		{ label: 'Book', icon: 'book_online', route: '/book', exact: true },
+		{ label: 'Menu', icon: 'restaurant_menu', route: '/menu', exact: true },
 	];
 }
